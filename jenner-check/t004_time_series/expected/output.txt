@@ -1,0 +1,950 @@
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     1
+
+                                                 Obs    price     time
+
+                                                  1      3.41    JAN06
+                                                  2      3.54    FEB06
+                                                  3      3.42    MAR06
+                                                  4      3.53    APR06
+                                                  5      3.45    MAY06
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     2
+
+                                           Obs    price    logprice     time
+
+                                            1      3.41     1.22671    JAN06
+                                            2      3.45     1.23837    FEB06
+                                            3      3.42     1.22964    MAR06
+                                            4      3.53     1.26130    APR06
+                                            5      3.45     1.23837    MAY06
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     3
+
+                                                Obs    logprice     time
+
+                                                 1      1.22964    MAR06
+                                                 2      1.26130    APR06
+                                                 3      1.23837    MAY06
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     4
+
+                                                Obs    price       time
+
+                                                 1      3.41    01MAR06
+                                                 2      3.45    01APR06
+                                                 3       .      01MAY06
+                                                 4      3.53    01JUN06
+                                                 5      3.45    01JUL06
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     5
+
+                                               Obs       time      price
+
+                                                1     01MAR06    3.41000
+                                                2     01APR06    3.45000
+                                                3     01MAY06    3.50957
+                                                4     01JUN06    3.53000
+                                                5     01JUL06    3.45000
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     6
+
+PROC GPLOT Output
+Data: WORK.EXAMPLE
+
+Variables: price1, price2, time
+
+    price1      price2        time
+----------  ----------  ----------
+     12.85       15.21       16437
+     13.29       14.23       16468
+     12.41       14.69       16496
+     15.21       13.27       16527
+     14.23       16.75       16557
+     13.56       15.33       16588
+
+price1: N=6, Min=12.41, Max=15.21, Mean=13.5917, Sum=81.55
+price2: N=6, Min=13.27, Max=16.75, Mean=14.9133, Sum=89.48
+time: N=6, Min=16437, Max=16588, Mean=16512.1667, Sum=99073
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     7
+
+                                                  The ARIMA Procedure
+
+
+                                                Name of Variable = freq     
+
+                                            Mean of Working Series  223.0974
+                                            Standard Deviation      57.56295
+                                            Number of Observations        38
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6     46.61         6    <.0001     0.577     0.599     0.401     0.379     0.277     0.131
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     8
+
+PROC GPLOT Output
+Data: WORK.A
+
+Variables: time, noise
+
+      time       noise
+----------  ----------
+        50  -0.3265929156
+        51  1.5424368654
+        52  0.2590291308
+        53  -0.5558338853
+        54  0.7787203766
+        55  -0.6551970481
+        56  -0.0221049521
+        57  -0.7726469607
+        58  0.7242335814
+        59  1.2633145661
+        60  0.1154359593
+        61  -0.3993318296
+        62  1.0417314406
+        63  -1.8599048607
+        64  -0.6378552069
+        65  -0.3924908475
+        66  -0.2203446683
+        67  -1.0545765048
+        68  1.6703379077
+        69  -0.4733853097
+        70  0.7343237819
+        71  0.7338966413
+        72  0.7215966344
+        73  -0.9582102355
+        74  -0.1017840723
+        75  0.2780655361
+        76  -0.28828279
+        77  -0.6788631556
+        78  0.413365469
+        79  1.9423692951
+        80  0.1670836857
+        81  -0.2692163074
+        82  1.0249689886
+        83  -0.4749071616
+        84  -0.8051905993
+        85  -1.5837591468
+        86  0.3410243346
+        87  -2.1691864241
+        88  0.448033191
+        89  0.353015984
+        90  0.0318579762
+        91  1.6741448653
+        92  -0.2523180508
+        93  -1.6128902043
+        94  0.4252417649
+        95  0.7311235939
+        96  0.0549421417
+        97  -0.8866410011
+        98  -0.2909576393
+        99  -1.1727529984
+       100  -0.0172651033
+       101  0.3711432213
+       102  0.4899388838
+       103  0.0923931693
+       104  -0.338457188
+       105  -3.0787455036
+       106  -0.6690716962
+       107  -0.7668466251
+       108  1.4192585353
+       109  1.138163449
+       110  1.1132228767
+       111  0.9489294969
+       112  -0.8104804665
+       113  -0.6125172953
+       114  0.2017424717
+       115  1.2776732599
+       116  -1.0690342453
+       117  0.3438812003
+       118  -1.327932193
+       119  -0.9543945408
+       120  -0.4695393494
+       121  0.4349340572
+       122  -1.1351468853
+       123  -1.3492639271
+       124  0.9825435994
+       125  1.2291359383
+       126  0.477775214
+       127  -0.0088573291
+       128  -1.3525539056
+       129  -0.9128901263
+       130  0.986108321
+       131  0.8783531068
+       132  -1.7239470605
+       133  1.1913834798
+       134  -0.2726855725
+       135  -0.9224479807
+       136  0.0961819211
+       137  -2.0945689255
+       138  0.857757597
+       139  0.9232681636
+       140  -1.1823605636
+       141  1.0766054519
+       142  -0.9585913303
+       143  -0.0234779281
+       144  0.5672416668
+       145  -0.855933812
+       146  -1.1302933806
+       147  0.0471594967
+       148  -0.5963161203
+       149  -0.3678382702
+
+time: N=100, Min=50, Max=149, Mean=99.5000, Sum=9950
+noise: N=100, Min=-3.0787455036100653, Max=1.9423692950661027, Mean=-0.0930, Sum=-9.30159381052001
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     9
+
+                                                  The ARIMA Procedure
+
+
+                                                Name of Variable = noise    
+
+                                            Mean of Working Series  -0.09302
+                                            Standard Deviation      0.957847
+                                            Number of Observations       100
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6      7.24         6    0.2990    -0.040    -0.073    -0.030    -0.194    -0.139     0.057
+              12      7.86        12    0.7960    -0.057     0.040     0.003     0.005    -0.018     0.021
+              18     11.07        18    0.8913     0.019     0.068    -0.139    -0.006     0.038     0.033
+              24     16.73        24    0.8601    -0.009     0.182     0.002    -0.032     0.063     0.074
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    10
+
+                                                  The ARIMA Procedure
+
+
+                                                  Name of Variable = x      
+
+                                            Mean of Working Series   22.5975
+                                            Standard Deviation       7.00269
+                                            Number of Observations        12
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6     16.11         6    0.0132     0.714     0.487     0.266     0.070    -0.086    -0.314
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    11
+
+
+                                                 The AUTOREG Procedure
+                     Dependent Variable   x
+
+                    Ordinary Least Squares Estimates
+
+          SSE                 26.1902206    DFE                                       10
+          MSE                    2.61902    Root MSE                             1.61834
+          SBC                 48.3900913    AIC                                47.420278
+          MAE                 1.19096737    AICC                              48.7536113
+          MAPE                6.39900394    HQC                               47.0612184
+          Durbin-Watson           2.7269    Total R-Square                        0.9555
+
+                        Parameter Estimates
+
+                                              Standard              Approx
+          Variable        DF     Estimate        Error  t Value   Pr > |t|
+          ----------------------------------------------------------------
+          Intercept        1       9.7086       0.9960     9.75     <.0001
+          t                1       1.9829       0.1353    14.65     <.0001
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    12
+
+PROC GPLOT Output
+Data: WORK.NONLINEAR
+
+Variables: x, t
+
+         x           t
+----------  ----------
+      1.85           1
+      7.48           2
+     14.29           3
+     23.02           4
+     37.42           5
+     74.27           6
+    140.72           7
+    265.81           8
+    528.23           9
+   1040.27          10
+   4113.73          11
+   8212.21          12
+  16405.95          13
+
+x: N=13, Min=1.85, Max=16405.95, Mean=2374.2500, Sum=30865.25
+t: N=13, Min=1, Max=13, Mean=7.0000, Sum=91
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    13
+
+
+                                                   The NLIN Procedure
+
+                     Method: Gauss-Newton
+
+                          Iterative Phase
+
+                                                 Sum of
+           Iter           a           b         Squares
+              0      0.1000      1.1000  354704225.688787
+              1     -1.2761      1.8440  240168757.579099
+              2    -22.1157      2.1957  138948907.953866
+              3    -14.2353      2.1295  4490270.210058
+              4    -10.9039      2.1139   903160.826679
+              5    -10.8201      2.1132   896563.200509
+              6    -10.8223      2.1132   896563.186058
+
+       Convergence criterion met.
+
+                        Estimation Summary
+
+           Method                    Gauss-Newton
+           Iterations                           6
+           Objective                 896563.18606
+           Observations Used                   13
+
+           Note: An intercept was not specified for this model.
+
+                                           Sum of          Mean              Approx
+           Source                DF       Squares        Square   F Value    Pr > F
+
+           Model                  2     354081155     177040578      2172    <.0001
+           Error                 11        896563         81506
+           Uncorrected Total     13     354977718
+
+                        Parameter Estimates
+
+                                    Approx
+           Parameter    Estimate    Std Error   95% Confidence Limits
+
+           a            -10.8223      13.6109     -40.7796      19.1351
+           b              2.1132       0.0034       2.1057       2.1207
+
+                  Approximate Correlation Matrix
+
+           Parameter              a             b
+
+           a              1.0000000    -0.6802988
+           b             -0.6802988     1.0000000
+
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    14
+
+PROC GPLOT Output
+Data: WORK.OUT
+
+Variables: x, t, xhat
+
+         x           t        xhat
+----------  ----------  ----------
+      1.85           1  -8.70904896
+      7.48           2  -17.1788770011
+     14.29           3  -23.029979679
+     23.02           4  -23.3471840636
+     37.42           5  -11.970137974
+     74.27           6  24.1192332985
+    140.72           7  112.4307642809
+    265.81           8  311.0983198204
+    528.23           9  742.9705575047
+   1040.27          10  1667.6516290749
+   4113.73          11  3633.737806762
+   8212.21          12  7800.5243787475
+  16405.95          13  16617.8376257206
+
+x: N=13, Min=1.85, Max=16405.95, Mean=2374.2500, Sum=30865.25
+t: N=13, Min=1, Max=13, Mean=7.0000, Sum=91
+xhat: N=13, Min=-23.347184063619775, Max=16617.837625720596, Mean=2371.2412, Sum=30826.135087532013
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    15
+
+PROC GPLOT Output
+Data: WORK.EXAMPLE5
+
+Variables: x, difx, t
+
+         x        difx           t
+----------  ----------  ----------
+      1.05           .           1
+     -0.84       -1.89           2
+     -1.42       -0.58           3
+       0.2        1.62           4
+      2.81        2.61           5
+      6.72        3.91           6
+       5.4       -1.32           7
+      4.38       -1.02           8
+      5.52        1.14           9
+      4.46       -1.06          10
+      2.89       -1.57          11
+     -0.43       -3.32          12
+     -4.86       -4.43          13
+     -8.54       -3.68          14
+    -11.54          -3          15
+    -16.22       -4.68          16
+    -19.41       -3.19          17
+    -21.64       -2.23          18
+    -22.51       -0.87          19
+    -23.51          -1          20
+    -24.49       -0.98          21
+    -25.54       -1.05          22
+    -24.06        1.48          23
+    -23.44        0.62          24
+    -23.41        0.03          25
+    -24.17       -0.76          26
+    -21.58        2.59          27
+       -19        2.58          28
+    -14.14        4.86          29
+    -12.69        1.45          30
+     -9.48        3.21          31
+    -10.29       -0.81          32
+     -9.88        0.41          33
+     -8.33        1.55          34
+     -4.67        3.66          35
+     -2.97         1.7          36
+     -2.91        0.06          37
+     -1.86        1.05          38
+     -1.91       -0.05          39
+      -0.8        1.11          40
+
+x: N=40, Min=-25.54, Max=6.72, Mean=-9.0778, Sum=-363.1100000000001
+difx: N=39, Min=-4.68, Max=4.859999999999999, Mean=-0.0474, Sum=-1.850000000000001
+t: N=40, Min=1, Max=40, Mean=20.5000, Sum=820
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    16
+
+PROC GPLOT Output
+Data: WORK.EXAMPLE5
+
+Variables: x, difx, t
+
+         x        difx           t
+----------  ----------  ----------
+      1.05           .           1
+     -0.84       -1.89           2
+     -1.42       -0.58           3
+       0.2        1.62           4
+      2.81        2.61           5
+      6.72        3.91           6
+       5.4       -1.32           7
+      4.38       -1.02           8
+      5.52        1.14           9
+      4.46       -1.06          10
+      2.89       -1.57          11
+     -0.43       -3.32          12
+     -4.86       -4.43          13
+     -8.54       -3.68          14
+    -11.54          -3          15
+    -16.22       -4.68          16
+    -19.41       -3.19          17
+    -21.64       -2.23          18
+    -22.51       -0.87          19
+    -23.51          -1          20
+    -24.49       -0.98          21
+    -25.54       -1.05          22
+    -24.06        1.48          23
+    -23.44        0.62          24
+    -23.41        0.03          25
+    -24.17       -0.76          26
+    -21.58        2.59          27
+       -19        2.58          28
+    -14.14        4.86          29
+    -12.69        1.45          30
+     -9.48        3.21          31
+    -10.29       -0.81          32
+     -9.88        0.41          33
+     -8.33        1.55          34
+     -4.67        3.66          35
+     -2.97         1.7          36
+     -2.91        0.06          37
+     -1.86        1.05          38
+     -1.91       -0.05          39
+      -0.8        1.11          40
+
+x: N=40, Min=-25.54, Max=6.72, Mean=-9.0778, Sum=-363.1100000000001
+difx: N=39, Min=-4.68, Max=4.859999999999999, Mean=-0.0474, Sum=-1.850000000000001
+t: N=40, Min=1, Max=40, Mean=20.5000, Sum=820
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    17
+
+                                                  The ARIMA Procedure
+
+
+                                                 Name of Variable = x                
+
+                                  Period(s) of Differencing                         1
+                                  Mean of Working Series                     -0.04744
+                                  Standard Deviation                         2.290863
+                                  Number of Observations                           39
+                                  Observation(s) eliminated by differencing         1
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6     49.35         6    <.0001     0.665     0.517     0.350     0.378     0.320     0.221
+
+                                         Conditional Least Squares Estimation            
+
+                                                   Standard              Approx          
+                              Parameter  Estimate     Error   t Value  Pr > |t|       Lag
+                              MU         -0.24355   0.78141     -0.31    0.7570         0
+                              AR1,1       0.67408   0.12268      5.49    <.0001         1
+
+                                             Constant Estimate    -0.07938
+                                             Variance Estimate    3.062774
+                                             Std Error Estimate   1.750078
+                                             AIC                  156.2776
+                                             SBC                  159.6047
+                                             Number of Residuals        39
+
+                                          Correlations of Parameter Estimates
+
+                                          Parameter        MU     AR1,1
+                                          MU            1.000    -0.064
+                                          AR1,1        -0.064     1.000
+
+                                        Autocorrelation Check of Residuals                                
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6      5.75         5    0.3314    -0.089     0.124    -0.163     0.174     0.101     0.188
+              12      7.57        11    0.7514    -0.163    -0.002    -0.023    -0.065    -0.050    -0.037
+              18     10.23        17    0.8935    -0.105     0.042    -0.100    -0.113    -0.064     0.013
+              24     12.69        23    0.9584    -0.023    -0.022    -0.092    -0.074     0.097    -0.039
+
+                                                 Model for variable x        
+
+                                          Estimated Mean             -0.24355
+                                          Period(s) of Differencing         1
+
+                                                Autoregressive Factors    
+
+                                             Factor 1:  1 - 0.67408 B**(1)
+
+                                             Forecasts for variable x              
+
+                                                              95% Confidence Limits
+                                    Obs  Forecast  Std Error                       
+                                     41   -0.1311     1.7501     -3.5612     3.2989
+                                     42    0.2403     3.4127     -6.4484     6.9291
+                                     43    0.4114     5.0519     -9.4902    10.3130
+                                     44    0.4473     6.6090    -12.5060    13.4006
+                                     45    0.3921     8.0650    -15.4150    16.1993
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    18
+
+PROC GPLOT Output
+Data: WORK.EXAMPLE2
+
+Variables: x, t
+
+         x           t
+----------  ----------
+      3.03           1
+      8.46           2
+     10.22           3
+       9.8           4
+     11.96           5
+      2.83           6
+      8.43           7
+     13.77           8
+     16.18           9
+     16.84          10
+     19.57          11
+     13.26          12
+     14.78          13
+     24.48          14
+     28.16          15
+     28.27          16
+     32.62          17
+     18.44          18
+     25.25          19
+     38.36          20
+      43.7          21
+     44.46          22
+     50.66          23
+     33.01          24
+     39.97          25
+     60.17          26
+     68.12          27
+     68.74          28
+     78.15          29
+     49.84          30
+     62.23          31
+     91.49          32
+     103.2          33
+    104.53          34
+    118.18          35
+     77.88          36
+     94.75          37
+    138.36          38
+    155.68          39
+    157.46          40
+    177.69          41
+    117.15          42
+
+x: N=42, Min=2.83, Max=177.69, Mean=54.2888, Sum=2280.13
+t: N=42, Min=1, Max=42, Mean=21.5000, Sum=903
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    19
+
+
+                                                 The AUTOREG Procedure
+                     Dependent Variable   x
+
+                    Ordinary Least Squares Estimates
+
+          SSE                 15466.1718    DFE                                       40
+          MSE                   386.6543    Root MSE                            19.66353
+          SBC                 374.833291    AIC                               371.357952
+          MAE                 14.8963337    AICC                              371.665644
+          MAPE                64.0884945    HQC                               372.631801
+                                            Total R-Square                        0.8300
+
+                  Durbin-Watson Statistics
+
+          Order        DW    Pr < DW    Pr > DW
+              1    0.7628     <.0001     1.0000
+
+          NOTE: Pr<DW is the p-value for testing positive autocorrelation, and Pr>DW is
+                the p-value for testing negative autocorrelation.
+
+                        Parameter Estimates
+
+                                              Standard              Approx
+          Variable        DF     Estimate        Error  t Value   Pr > |t|
+          ----------------------------------------------------------------
+          Intercept        1     -20.9103       6.1783    -3.38     0.0016
+          t                1       3.4976       0.2503    13.97     <.0001
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    20
+
+
+                                                 The AUTOREG Procedure
+                     Dependent Variable   x
+
+                    Ordinary Least Squares Estimates
+
+          SSE                 15466.1718    DFE                                       40
+          MSE                   386.6543    Root MSE                            19.66353
+          SBC                 374.833291    AIC                               371.357952
+          MAE                 14.8963337    AICC                              371.665644
+          MAPE                64.0884945    HQC                               372.631801
+          Durbin-Watson           0.7628    Total R-Square                        0.8300
+
+                        Parameter Estimates
+
+                                              Standard              Approx
+          Variable        DF     Estimate        Error  t Value   Pr > |t|
+          ----------------------------------------------------------------
+          Intercept        1     -20.9103       6.1783    -3.38     0.0016
+          t                1       3.4976       0.2503    13.97     <.0001
+
+                     Estimates of Autocorrelations
+
+          Lag    Covariance    Correlation    -1 9 8 7 6 5 4 3 2 1 0 1 2 3 4 5 6 7 8 9 1
+            0    368.242186       1.000000    |                    |********************|
+            1    221.888518       0.602561    |                    |************        |
+            2    116.158401       0.315440    |                    |******              |
+            3     57.744026       0.156810    |                    |***                 |
+            4    21.8708684       0.059393    |                    |*                   |
+            5    74.8476994       0.203257    |                    |****                |
+
+                Backward Elimination of
+                Autoregressive Terms
+
+          Lag     Estimate    t Value    Pr > |t|
+            3    -0.035687      -0.19      0.8540
+            2     0.060897       0.37      0.7148
+            4     0.216639       1.37      0.1804
+            5    -0.168062      -1.33      0.1929
+
+                    Preliminary MSE    234.54
+
+              Estimates of Autoregressive Parameters
+
+                          Standard
+          Lag   Coefficient      Error    t Value
+          ------------------------------------------
+            1     -0.602561   0.127794      -4.72
+
+                    Algorithm converged.
+
+                    Maximum Likelihood Estimates
+
+          SSE                  9643.7101    DFE                                       39
+          MSE                  247.27462    Root MSE                            15.72497
+          SBC                 359.197568    AIC                               353.984559
+          MAE                 10.2267417    AICC                              354.616138
+          MAPE                40.5221599    HQC                               355.895333
+          Log Likelihood      -173.99228    Transformed Regression R-Square       0.5766
+          Durbin-Watson           1.6570    Total R-Square                        0.8940
+                                            Observations                              42
+
+                        Parameter Estimates
+
+                                              Standard              Approx
+          Variable        DF     Estimate        Error  t Value   Pr > |t|
+          ----------------------------------------------------------------
+          Intercept        1     -17.5402      11.5887    -1.51     0.1382
+          t                1       3.3596       0.4613     7.28     <.0001
+          AR1              1      -0.6099       0.1255    -4.86     <.0001
+
+                        Autoregressive parameters assumed given
+
+                                              Standard              Approx
+          Variable        DF     Estimate        Error  t Value   Pr > |t|
+          ----------------------------------------------------------------
+          Intercept        1     -17.5402      11.5860    -1.51     0.1381
+          t                1       3.3596       0.4610     7.29     <.0001
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    21
+
+
+                                                 The AUTOREG Procedure
+                     Dependent Variable   x
+
+                    Ordinary Least Squares Estimates
+
+          SSE                 19895.1484    DFE                                       41
+          MSE                  485.24752    Root MSE                            22.02833
+          SBC                 381.672092    AIC                               379.934423
+          MAE                 16.8134694    AICC                              380.034423
+          MAPE                56.4781636    HQC                               380.571347
+          Durbin-Watson           0.5919    Total R-Square                        0.9074
+
+          NOTE: No intercept term is used. R-squares are redefined.
+
+                        Parameter Estimates
+
+                                              Standard              Approx
+          Variable        DF     Estimate        Error  t Value   Pr > |t|
+          ----------------------------------------------------------------
+          t                1       2.7596       0.1377    20.04     <.0001
+
+                     Estimates of Autocorrelations
+
+          Lag    Covariance    Correlation    -1 9 8 7 6 5 4 3 2 1 0 1 2 3 4 5 6 7 8 9 1
+            0    473.694011       1.000000    |                    |********************|
+            1    333.475072       0.703988    |                    |**************      |
+            2    218.865633       0.462040    |                    |*********           |
+            3    154.468252       0.326093    |                    |*******             |
+            4    109.944622       0.232101    |                    |*****               |
+            5     156.80688       0.331030    |                    |*******             |
+
+                Backward Elimination of
+                Autoregressive Terms
+
+          Lag     Estimate    t Value    Pr > |t|
+            3    -0.089665      -0.45      0.6521
+            2     0.076529       0.46      0.6455
+            4     0.228341       1.45      0.1557
+            5    -0.177179      -1.56      0.1263
+
+                    Preliminary MSE    238.93
+
+              Estimates of Autoregressive Parameters
+
+                          Standard
+          Lag   Coefficient      Error    t Value
+          ------------------------------------------
+            1     -0.703988   0.112294      -6.27
+
+                    Algorithm converged.
+
+                    Maximum Likelihood Estimates
+
+          SSE                 10039.1816    DFE                                       40
+          MSE                  250.97954    Root MSE                            15.84233
+          SBC                 357.324648    AIC                               353.849309
+          MAE                 10.2223176    AICC                              354.157001
+          MAPE                32.1708302    HQC                               355.123158
+          Log Likelihood      -174.92465    Transformed Regression R-Square       0.6876
+          Durbin-Watson           1.6981    Total R-Square                        0.9532
+                                            Observations                              42
+
+          NOTE: No intercept term is used. R-squares are redefined.
+
+                        Parameter Estimates
+
+                                              Standard              Approx
+          Variable        DF     Estimate        Error  t Value   Pr > |t|
+          ----------------------------------------------------------------
+          t                1       2.7637       0.2948     9.38     <.0001
+          AR1              1      -0.6883       0.1124    -6.12     <.0001
+
+                        Autoregressive parameters assumed given
+
+                                              Standard              Approx
+          Variable        DF     Estimate        Error  t Value   Pr > |t|
+          ----------------------------------------------------------------
+          t                1       2.7637       0.2946     9.38     <.0001
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    22
+
+PROC GPLOT Output
+Data: WORK.OUT
+
+Variables: x, t, xp, trend
+
+         x           t          xp       trend
+----------  ----------  ----------  ----------
+      3.03           1  2.7637494996  2.7637494996
+      8.46           2  5.7107660742  5.5274989992
+     10.22           3  10.3097644448  8.2912484989
+       9.8           4  12.3826073189  11.0549979985
+     11.96           5  12.9549000616  13.8187474981
+      2.83           6  15.3030732351  16.5824969977
+      8.43           7  9.8800487095  19.3462464974
+     13.77           8  14.5960624574  22.109995997
+     16.18           9  19.1331115106  24.8737454966
+     16.84          10  21.6533661212  27.6374949962
+     19.57          11  22.9690506721  30.4012444959
+     13.26          12  25.7095695222  33.1649939955
+     14.78          13  22.227623607  35.9287434951
+     24.48          14  24.1352683015  38.6924929947
+     28.16          15  31.6734176176  41.4562424944
+     28.27          16  35.0678459286  44.219991994
+     32.62          17  36.004951318  46.9837414936
+     18.44          18  39.8605578803  49.7474909932
+     25.25          19  30.9614883255  52.5112404929
+     38.36          20  36.5103762289  55.2749899925
+      43.7          21  46.395716347  58.0387394921
+     44.46          22  50.9327654002  60.8024889917
+     50.66          23  52.317282526  63.5662384914
+     33.01          24  57.4462917229  66.329987991
+     39.97          25  46.1587318212  69.0937374906
+     60.17          26  51.8108685869  71.8574869902
+     68.12          27  66.5764382608  74.6212364899
+     68.74          28  72.9100175173  77.3849859895
+     78.15          29  74.1981690383  80.1487354891
+     49.84          30  81.5367038874  82.9124849887
+     62.23          31  62.9115915082  85.6762344884
+     91.49          32  72.3013370875  88.439983988
+     103.2          33  93.3031380416  91.2037334876
+    104.53          34  102.224822112  93.9674829872
+    118.18          35  104.0016849143  96.7312324869
+     77.88          36  114.2587209365  99.4949819865
+     94.75          37  87.3805828344  102.2587314861
+    138.36          38  99.8540277663  105.0224809857
+    155.68          39  130.7333032095  107.7862304854
+    157.46          40  143.5164947281  110.549979985
+    177.69          41  145.6031041172  113.3137294846
+    117.15          42  160.3893235636  116.0774789842
+
+x: N=42, Min=2.83, Max=177.69, Mean=54.2888, Sum=2280.13
+t: N=42, Min=1, Max=42, Mean=21.5000, Sum=903
+xp: N=42, Min=2.7637494996247196, Max=160.38932356362847, Mean=55.8707, Sum=2346.568714761813
+trend: N=42, Min=2.7637494996247196, Max=116.07747898423823, Mean=59.4206, Sum=2495.665798161121
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    23
+
+
+                                                 The AUTOREG Procedure
+                     Dependent Variable   x
+
+                    Ordinary Least Squares Estimates
+
+          SSE                 12091.1194    DFE                                       40
+          MSE                  302.27799    Root MSE                            17.38614
+          SBC                 353.219365    AIC                               351.505793
+          MAE                 11.2954011    AICC                              351.608357
+          MAPE                31.3734063    HQC                               352.129781
+                                            Total R-Square                        0.9437
+
+          NOTE: No intercept term is used. R-squares are redefined.
+
+                    Miscellaneous Statistics
+
+          Statistic          Value        Prob    Label
+          Durbin h         -0.4163      0.6614    Pr > h
+
+                        Parameter Estimates
+
+                                              Standard              Approx
+          Variable        DF     Estimate        Error  t Value   Pr > |t|
+          ----------------------------------------------------------------
+          lagx             1       1.0040       0.0388    25.89     <.0001
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    24
+
+PROC GPLOT Output
+Data: WORK.OUT
+
+Variables: x, t, lagx, xp
+
+         x           t        lagx          xp
+----------  ----------  ----------  ----------
+      3.03           1           .           .
+      8.46           2        3.03  3.042213791
+     10.22           3        8.46  8.4941018719
+       9.8           4       10.22  10.2611963512
+     11.96           5         9.8  9.8395033504
+      2.83           6       11.96  12.0082102114
+      8.43           7        2.83  2.8414076002
+     13.77           8        8.43  8.4639809433
+     16.18           9       13.77  13.8255062383
+     16.84          10       16.18  16.2452208378
+     19.57          11       16.84  16.9078812675
+     13.26          12       19.57  19.6488857723
+     14.78          13       13.26  13.3134504517
+     24.48          14       14.78  14.839577502
+     28.16          15       24.48  24.578677757
+     28.27          16       28.16  28.2735116682
+     32.62          17       28.27  28.3839550732
+     18.44          18       32.62  32.7514897236
+     25.25          19       18.44  18.5143307941
+     38.36          20       25.25  25.3517815917
+      43.7          21       38.36  38.5146274003
+     44.46          22        43.7  43.8761526953
+     50.66          23       44.46  44.6392162205
+     33.01          24       50.66  50.8642081361
+     39.97          25       33.01  33.1430617957
+     60.17          26       39.97  40.1311172364
+     68.12          27       60.17  60.4125425098
+     68.74          28       68.12  68.3945885951
+     78.15          29       68.74  69.0170877867
+     49.84          30       78.15  78.465019065
+     62.23          31       49.84  50.0409027537
+     91.49          32       62.23  62.4808462753
+     103.2          33       91.49  91.8587919931
+    104.53          34       103.2  103.6159944659
+    118.18          35      104.53  104.9513556349
+     77.88          36      118.18  118.6563781587
+     94.75          37       77.88  78.1939307074
+    138.36          38       94.75  95.1319329035
+    155.68          39      138.36  138.917722813
+    157.46          40      155.68  156.3075389385
+    177.69          41      157.46  158.0947140368
+    117.15          42      177.69  178.4062602388
+
+x: N=42, Min=2.83, Max=177.69, Mean=54.2888, Sum=2280.13
+t: N=42, Min=1, Max=42, Mean=21.5000, Sum=903
+lagx: N=41, Min=2.83, Max=177.69, Mean=52.7556, Sum=2162.98
+xp: N=41, Min=2.8414076001787008, Max=178.4062602387821, Mean=52.9683, Sum=2171.698873157076

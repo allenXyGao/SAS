@@ -1,0 +1,1145 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /*Data Manipulation*/
+4
+5          /*1. Data step*/
+6          *--------------------------------------------------------------------------------------------------------------;
+7          * set two data sets
+8          *-----------------------------------------;
+9          * case 1: Stacking data bu Using SET statement;
+10         data example;
+11         set sashelp.cars;
+12         keep make model type origin MSRP weight length;
+13         run;
+NOTE: SASHELP.CARS is a stand-in: its values are generated, not the documented 2004 model-year data.
+
+NOTE: There were 100 observations read from the data set SASHELP.CARS.
+NOTE: The data set WORK.EXAMPLE has 100 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+14
+15         data data1;
+16         set example;
+17         where type = 'SUV';
+18         run;
+
+NOTE: There were 12 observations read from the data set WORK.EXAMPLE.
+      WHERE type='SUV';
+NOTE: The data set WORK.DATA1 has 12 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+19
+20         data data2;
+21         set example;
+22         where type = 'Truck';
+23         run;
+
+NOTE: There were 2 observations read from the data set WORK.EXAMPLE.
+      WHERE type='Truck';
+NOTE: The data set WORK.DATA2 has 2 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+24
+25         data stacked_data;
+26         set data1 data2;
+27         run;
+
+NOTE: There were 12 observations read from the data set WORK.DATA1.
+NOTE: There were 2 observations read from the data set WORK.DATA2.
+NOTE: The data set WORK.STACKED_DATA has 14 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+28         proc print data = stacked_data;
+29         run;
+
+NOTE: There were 14 observations read from the data set WORK.STACKED_DATA.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+30
+31         * case 2: Interleaving data sets Using SET statement;
+32         proc sort data = data1 out = sorted1;
+33         by weight;
+34         proc sort data = data2 out = sorted2;
+NOTE: There were 12 observations read from the data set WORK.DATA1.
+NOTE: The data set WORK.SORTED1 has 12 observations and 7 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+35         by weight;
+36         run;
+NOTE: There were 2 observations read from the data set WORK.DATA2.
+NOTE: The data set WORK.SORTED2 has 2 observations and 7 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+37
+38         data interleaving;
+39         set sorted1 sorted2;
+40         by weight;
+41         run;
+
+NOTE: There were 12 observations read from the data set WORK.SORTED1.
+NOTE: There were 2 observations read from the data set WORK.SORTED2.
+NOTE: The data set WORK.INTERLEAVING has 14 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+42         proc print data = interleaving;
+43         run;
+
+NOTE: There were 14 observations read from the data set WORK.INTERLEAVING.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+44
+45         * by sorting we can get the same results from UNION;
+46         proc sort data = data1 out = sorted1;
+47         by make;
+48         proc sort data = data2 out = sorted2;
+NOTE: There were 12 observations read from the data set WORK.DATA1.
+NOTE: The data set WORK.SORTED1 has 12 observations and 7 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+49         by make;
+50         run;
+NOTE: There were 2 observations read from the data set WORK.DATA2.
+NOTE: The data set WORK.SORTED2 has 2 observations and 7 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+51
+52         data interleaving2;
+53         set sorted1 sorted2;
+54         by make;
+55         run;
+
+NOTE: There were 12 observations read from the data set WORK.SORTED1.
+NOTE: There were 2 observations read from the data set WORK.SORTED2.
+NOTE: The data set WORK.INTERLEAVING2 has 14 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+56         proc print data = interleaving2;
+57         run;
+
+NOTE: There were 14 observations read from the data set WORK.INTERLEAVING2.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+58
+59
+60         * merge two data sets;
+61         *-----------------------------------------;
+62         * case 1: Combining data sets Using one-to-one merge;
+63         proc sql;
+64         create table data1 as
+65         select
+66         	distinct make,
+67         	avg(weight) as avg_weight
+68         from example
+69         where weight between 2500 and 3500
+70         group by make
+71         order by make;
+NOTE: Table WORK.DATA1 created, with 6 rows and 2 columns.
+72         quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+73
+74         proc sql;
+75         create table data2 as
+76         select
+77         	distinct make,
+78         	origin,
+79         	avg(length) as avg_length
+80         from example
+81         where weight between 2000 and 3200
+82         group by make
+83         order by make;
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.DATA2 created, with 6 rows and 3 columns.
+84         quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+85
+86         proc print data = data1;
+87         run;
+
+NOTE: There were 6 observations read from the data set WORK.DATA1.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+88         proc print data = data2;
+89         run;
+
+NOTE: There were 6 observations read from the data set WORK.DATA2.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+90
+91         data one_to_one_merge;
+92         merge data1 data2;
+93         by make;
+94         run;
+
+NOTE: There were 6 observations read from the data set WORK.DATA1.
+NOTE: There were 6 observations read from the data set WORK.DATA2.
+NOTE: The data set WORK.ONE_TO_ONE_MERGE has 6 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+95         proc print data = one_to_one_merge;
+96         run;
+
+NOTE: There were 6 observations read from the data set WORK.ONE_TO_ONE_MERGE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+97
+98         * now there are some missing values in data set one_to_one_merge, so we will deal with the missing values;
+99         * summarize the frequency and percentage of missing values within the data;
+100        * count the missing values for numeric and character variables;
+101        data info;
+102        set one_to_one_merge;
+103        num_miss = nmiss(avg_weight, avg_length);
+104        char_miss = cmiss(origin);
+105        run;
+
+NOTE: There were 6 observations read from the data set WORK.ONE_TO_ONE_MERGE.
+NOTE: The data set WORK.INFO has 6 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+106        proc print data = info;
+107        run;
+
+NOTE: There were 6 observations read from the data set WORK.INFO.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+108
+109        * Methods for summarizing and reporting missing values:PROC FORMAT + PROC FREQ;
+110        proc format;
+111        value $missing_char '' = 'missing' other = 'not missing';
+112        value missing_numeric . = 'missing' other  = 'not missing';
+113        run;
+NOTE: Format $MISSING_CHAR has been output.
+NOTE: Format MISSING_NUMERIC has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+114
+115        proc freq data = one_to_one_merge;
+116        tables _all_ / missing nocum nopercent;
+117        format _char_ $missing_char. _numeric_ missing_numeric.;
+118        run;
+NOTE: There were 6 observations read from the data set WORK.ONE_TO_ONE_MERGE.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+119
+120        * Using MISSING function to  remove / maintain missing values;
+121        * maintain missing values;
+122        data missing;
+123        set one_to_one_merge;
+124        where missing(avg_length);
+125        run;
+
+NOTE: There were 0 observations read from the data set WORK.ONE_TO_ONE_MERGE.
+      WHERE MISSING(avg_length);
+NOTE: The data set WORK.MISSING has 0 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+126        proc print data = missing;
+127        run;
+NOTE: No observations in data set WORK.MISSING.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+128
+129        * delete missing values;
+130        data without_missing;
+131        set one_to_one_merge;
+132        where not missing(avg_length) and not missing(avg_weight) and not missing(origin);
+133        run;
+
+NOTE: There were 6 observations read from the data set WORK.ONE_TO_ONE_MERGE.
+      WHERE  not MISSING(avg_length) and  not MISSING(avg_weight) and  not MISSING(origin);
+NOTE: The data set WORK.WITHOUT_MISSING has 6 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+134        proc print data = without_missing;
+135        run;
+
+NOTE: There were 6 observations read from the data set WORK.WITHOUT_MISSING.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+136
+137
+138        * case 2: Combining data sets Using one-to-many match merge;
+139        * e.g. suppose ypou have data for every state in the U.S. and want to combine it with data for every county!!;
+140        proc sql;
+141        create table large as
+142        select
+143        	*
+144        from example
+145        where weight > 3000
+146        order by origin;
+NOTE: Table WORK.LARGE created, with 78 rows and 7 columns.
+147        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+148
+149        proc sql;
+150        create table origins as
+151        select
+152        	origin,
+153        	avg(weight) as avg_weight
+154        from example
+155        group by origin
+156        order by origin;
+NOTE: Table WORK.ORIGINS created, with 3 rows and 2 columns.
+157        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+158
+159        data one_to_many_merge;
+160        merge large origins;
+161        by origin;
+162        if weight < avg_weight then flag = 'small';
+163        else flag = 'big';
+164        run;
+
+NOTE: There were 78 observations read from the data set WORK.LARGE.
+NOTE: There were 3 observations read from the data set WORK.ORIGINS.
+NOTE: The data set WORK.ONE_TO_MANY_MERGE has 78 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+165        proc print data = one_to_many_merge;
+166        run;
+
+NOTE: There were 78 observations read from the data set WORK.ONE_TO_MANY_MERGE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+167
+168
+169        * case 3: Merging Summary Statistics with the original data;
+170        * first summarize the avg weight for each origin (PROC MEANS + BY) remember doing the sort before PROC MEANS;
+171        proc sort data = example;
+172        by origin;
+173
+174        proc means data = example;
+NOTE: There were 100 observations read from the data set WORK.EXAMPLE.
+NOTE: The data set WORK.EXAMPLE has 100 observations and 7 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+175        var weight;
+176        by origin;
+177        output out = out mean(weight) = avg;
+178        run;
+NOTE: There were 100 observations read from the data set WORK.EXAMPLE.
+NOTE: The data set WORK.OUT has 3 observations and 4 variables.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+179        * then merge;
+180        data merge_avg;
+181        merge example out;
+182        by origin;
+183        run;
+
+NOTE: There were 100 observations read from the data set WORK.EXAMPLE.
+NOTE: There were 3 observations read from the data set WORK.OUT.
+NOTE: The data set WORK.MERGE_AVG has 100 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+184        proc print data = merge_avg;
+185        by origin;
+186        id origin;
+187        run;
+
+NOTE: There were 100 observations read from the data set WORK.MERGE_AVG.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+188
+189        * case 4: Combining a Grand total with the original data;
+190        * SAS reads summary data set with a SET statement but only in the first iteration of the DATA step (if _N_ = 1 then set summary_data);
+191        proc means data = example;
+192        var weight;
+193        output out = out mean(weight) = avg_weight;
+194        run;
+NOTE: There were 100 observations read from the data set WORK.EXAMPLE.
+NOTE: The data set WORK.OUT has 1 observations and 3 variables.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+195
+196        data summary_merge;
+197        if _N_ = 1 then set out;
+198        set example;
+199        if weight < avg_weight then flag = 'less';
+200        else flag = 'more';
+201        run;
+
+NOTE: There were 100 observations read from the data set WORK.EXAMPLE.
+NOTE: There were 1 observations read from the data set WORK.OUT.
+NOTE: The data set WORK.SUMMARY_MERGE has 100 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+202        proc print data = summary_merge;
+203        run;
+
+NOTE: There were 100 observations read from the data set WORK.SUMMARY_MERGE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+204
+205        * Project: Suppose one origin has multiple recoreds;
+206        data subset;
+207        set example;
+208        keep origin weight length;
+209        run;
+
+NOTE: There were 100 observations read from the data set WORK.EXAMPLE.
+NOTE: The data set WORK.SUBSET has 100 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+210        proc print data = subset;
+211        run;
+
+NOTE: There were 100 observations read from the data set WORK.SUBSET.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+212
+213        * task 1: find the first obs for each origin;
+214        proc sort data = subset out = sorted;
+215        by origin;
+216        run;
+NOTE: There were 100 observations read from the data set WORK.SUBSET.
+NOTE: The data set WORK.SORTED has 100 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+217        data first;
+218        set sorted;
+219        by origin;
+220        if first.origin;
+221        run;
+
+NOTE: There were 100 observations read from the data set WORK.SORTED.
+NOTE: The data set WORK.FIRST has 3 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+222        proc print data = first;
+223        run;
+
+NOTE: There were 3 observations read from the data set WORK.FIRST.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+224
+225
+226        * task 2: find the last obs for each origin;
+227        proc sort data = subset out = sorted;
+228        by origin;
+229        run;
+NOTE: There were 100 observations read from the data set WORK.SUBSET.
+NOTE: The data set WORK.SORTED has 100 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+230        data last;
+231        set sorted;
+232        by origin;
+233        if last.origin;
+234        run;
+
+NOTE: There were 100 observations read from the data set WORK.SORTED.
+NOTE: The data set WORK.LAST has 3 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+235        proc print data = last;
+236        run;
+
+NOTE: There were 3 observations read from the data set WORK.LAST.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+237
+238        * task 3: find the maximum weight and length for each origin;
+239        * method 1: using sort + last / first;
+240        proc sort data = subset out = sorted2;
+241        by origin descending weight descending length;
+242        run;
+NOTE: There were 100 observations read from the data set WORK.SUBSET.
+NOTE: The data set WORK.SORTED2 has 100 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+243        data d3_1;
+244        set sorted2;
+245        by origin;
+246        if first.origin;
+247        run;
+
+NOTE: There were 100 observations read from the data set WORK.SORTED2.
+NOTE: The data set WORK.D3_1 has 3 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+248        proc print data = d3_1;
+249        run;
+
+NOTE: There were 3 observations read from the data set WORK.D3_1.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+250
+251        * method 2: proc sql;
+252        proc sql;
+253        select
+254        	origin,
+255        	weight,
+256        	length
+257        from subset
+258        group by origin
+259        having weight = max(weight);
+NOTE: The query requires remerging summary statistics back with the original data.
+260        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+261
+262        * method 3: nodupkey!! need two sort;
+263        proc sort data = subset out = sorted3;
+264        by origin descending weight length;
+265        run;
+NOTE: There were 100 observations read from the data set WORK.SUBSET.
+NOTE: The data set WORK.SORTED3 has 100 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+266        proc sort data = sorted3 nodupkey;
+267        by origin;
+268        run;
+NOTE: There were 100 observations read from the data set WORK.SORTED3.
+NOTE: 97 observations with duplicate key values were deleted.
+NOTE: The data set WORK.SORTED3 has 3 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+269
+270        proc print data = sorted3;
+271        run;
+
+NOTE: There were 3 observations read from the data set WORK.SORTED3.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+272
+273
+274
+275
+276        /*2. PROC SQL*/
+277        *------------------------------------------------------------------------------------------------------------------------------------;
+278        * proc sql allows users to retrieve, summarize, join and sort data;
+279        * is used to (1). generate reports and summary statistics (2). retrieve and combine data from tables
+280        * (3). create tables, views and indexes (4). retrieve data from DBMS ;
+281        /*PROC SQL allows you to combine the functionality of the DATA step and PROC step in a single step*/
+282
+283        * we use a subset of dataset cars in sashelp lib as an example;
+284        data example;
+285        set sashelp.cars;
+286        keep make model type origin MSRP weight length;
+287        run;
+
+NOTE: There were 100 observations read from the data set SASHELP.CARS.
+NOTE: The data set WORK.EXAMPLE has 100 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+288        proc print data = example;
+289        run;
+
+NOTE: There were 100 observations read from the data set WORK.EXAMPLE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+290
+291        proc sql;
+292        select
+293        	origin,
+294        	avg(weight) as avg_weight,
+295        	avg(length) as avg_length,
+296        	avg(MSRP) as avg_msrp
+297        from example
+298        where type in ('SUV', 'Sports', 'Truck', 'Hybrid')
+299        group by origin
+300        having avg_weight <= 4000;
+NOTE: No rows were selected.
+301        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+302
+303
+304        proc sql;
+305        select
+306        	make,
+307        	origin,
+308        	case
+309        		when weight < 2500 then 'small'
+310        		when weight between 2500 and 3500 then 'medium'
+311        		else 'heavy'
+312        	end as sizeOfcar
+313        from example;
+314        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+315
+316
+317        proc sql;
+318        select
+319        	make,
+320        	origin,
+321        	weight / length as ratio,
+322        	/*use the CALCULATED keyword with the alias to inform PROC SQL that the value is calculated within the query*/
+323        	msrp * calculated ratio as new
+324        from example;
+325        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+326
+327
+328        * calculate descriptive statistics by using GROUP BY;
+329        proc sql;
+330        select
+331        	type,
+332        	max(weight) as max_weight,
+333        	max(length) as max_length
+334        from example
+335        group by type
+336        order by type;
+337        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+338
+339
+340        * find the type of cars with the maximum average weight;
+341        proc sql;
+342        select
+343        	type
+344        from
+345        (select
+346        	type,
+347        	avg(weight) as avg_weight
+348        from example
+349        group by type
+350        ) as temp
+351        order by temp.avg_weight desc;
+NOTE: The query as specified involves ordering by an item that doesn't appear in its SELECT clause.
+352        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+353
+354
+355
+356        * select data from multiple tables;
+357        * inner join: select all rows from both tables as long as there is a match between the columns in both tables;
+358        data data1;
+359        set example;
+360        keep make origin type weight;
+361        run;
+
+NOTE: There were 100 observations read from the data set WORK.EXAMPLE.
+NOTE: The data set WORK.DATA1 has 100 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+362
+363        data data2;
+364        set example;
+365        keep make origin type length;
+366        run;
+
+NOTE: There were 100 observations read from the data set WORK.EXAMPLE.
+NOTE: The data set WORK.DATA2 has 100 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+367
+368        proc sql feedback;
+369        create table newd as
+370        select d1.make, d1.origin, d1.type, d1.weight, d2.length
+371        from data1 as d1
+372        inner join data2 as d2
+373        /*these keys might not be the primary, hence the results might not be what we preferred */
+374        on d1.make = d2.make and d1.origin = d2.origin and d1.type = d2.type;
+NOTE: Table WORK.NEWD created, with 824 rows and 5 columns.
+375        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+376
+377
+378        * outer join: returns all matching records from both tables whether or not the other table matches to it;
+379        * left outer join: returns all rows from the left table, with the matching rows in the right table;
+380        data data1;
+381        set example;
+382        keep make origin type weight;
+383        run;
+
+NOTE: There were 100 observations read from the data set WORK.EXAMPLE.
+NOTE: The data set WORK.DATA1 has 100 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+384
+385        data data2;
+386        set example;
+387        where length > 200;
+388        keep make origin type length;
+389        run;
+
+NOTE: There were 2 observations read from the data set WORK.EXAMPLE.
+      WHERE length>200;
+NOTE: The data set WORK.DATA2 has 2 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+390
+391        * 428 obs in data1 while 63 obs in data2;
+392        proc sql;
+393        create table left_join as
+394        select d1.make, d1.origin, d1.type, d1.weight, d2.length
+395        from data1 d1
+396        left join data2 d2
+397        on d1.make = d2.make and d1.origin = d2.origin and d1.type = d2.type;
+NOTE: Table WORK.LEFT_JOIN created, with 102 rows and 5 columns.
+398        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+399
+400
+401        * cartesian join;
+402        proc sql;
+403        create table data1 as
+404        select distinct make, max(weight) as max_weight
+405        from example
+406        group by make;
+NOTE: Table WORK.DATA1 created, with 6 rows and 2 columns.
+407        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+408        * 38 obs;
+409
+410        proc sql;
+411        create table data2 as
+412        select distinct type, max(length) as max_len
+413        from example
+414        group by type;
+NOTE: Table WORK.DATA2 created, with 5 rows and 2 columns.
+415        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+416        * 6 obs;
+417
+418        proc print data = data1;
+419        run;
+
+NOTE: There were 6 observations read from the data set WORK.DATA1.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+420        proc print data = data2;
+421        run;
+
+NOTE: There were 5 observations read from the data set WORK.DATA2.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+422
+423        proc sql;
+424        create table cartesian_join as
+425        select
+426        	d1.make, d2.type
+427        from data1 as d1, data2 as d2;
+NOTE: The execution of this query involves performing one or more Cartesian product joins that can not be optimized.
+NOTE: Table WORK.CARTESIAN_JOIN created, with 30 rows and 2 columns.
+428        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+429
+430        proc print data = cartesian_join;
+431        run;
+
+NOTE: There were 30 observations read from the data set WORK.CARTESIAN_JOIN.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+432        * 38 * 6 = 228 obs in cartesian_join dataset;
+433
+434        * concatenating tables using UNION operator;
+435        proc freq data = example;
+436        tables type;
+437        run;
+NOTE: There were 100 observations read from the data set WORK.EXAMPLE.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+438
+439        proc sql;
+440        create table SUV as
+441        select *
+442        from example
+443        where type = 'SUV';
+NOTE: Table WORK.SUV created, with 12 rows and 7 columns.
+444        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+445        * 60 obs in SUV dataset;
+446
+447        proc sql;
+448        create table Truck as
+449        select *
+450        from example
+451        where type = 'Truck';
+NOTE: Table WORK.TRUCK created, with 2 rows and 7 columns.
+452        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+453        *24 obs in Truck dataset;
+454
+455        proc sql;
+456        create table output as
+457        select Make, Model, Type, Origin, MSRP, Weight, Length
+458        from SUV
+459        UNION
+460        select Make, Model, Type, Origin, MSRP, Weight, Length
+461        from Truck;
+NOTE: Table WORK.OUTPUT created, with 14 rows and 7 columns.
+462        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+463        /*UNION is somewhat different from SET in data step: UNION sorts the data by the first column while SET maintains the order of two raw data sets*/
+464        * 84 obs in output;
+465        proc print data = SUV;
+466        run;
+
+NOTE: There were 12 observations read from the data set WORK.SUV.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+467
+468        proc print data = Truck;
+469        run;
+
+NOTE: There were 2 observations read from the data set WORK.TRUCK.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+470
+471        proc print data = output;
+472        run;
+
+NOTE: There were 14 observations read from the data set WORK.OUTPUT.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+473
+474
+475        * projects: data manipulation + data visualization;
+476        *------------------------------------------------------------------------------------------------------------------------------------;
+477        data project;
+478        set sashelp.cars;
+479        keep make model type origin MSRP weight length;
+480        run;
+
+NOTE: There were 100 observations read from the data set SASHELP.CARS.
+NOTE: The data set WORK.PROJECT has 100 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+481
+482        * task 1: plot the relationship between weight and length by type and display them in a panel;
+483        * weight by type;
+484        proc sgpanel data = project;
+485        panelby type / novarname spacing = 5;
+486        scatter x = weight y = length;
+487        run;
+NOTE: Listing image output written to ./ods_output/sgpanel.svg.
+NOTE: PROCEDURE SGPANEL used (Total process time):
+      real time           0.11 seconds
+      cpu time            0.11 seconds
+      
+
+488
+489        * task 2: plot the bar chart shows the freq in each origin in each type;
+490        proc sgplot data = project;
+491        vbar type / group = origin groupdisplay = cluster;
+492        label type = 'different types of car' ;
+493        title 'Number of cars/ types from different origins';
+494        run;
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+      
+
+495
+496        title;
+497
+498        proc sgplot data = project;
+499        vbar origin / group = type groupdisplay = cluster;
+500        label origin = 'different origins' ;
+501        title 'Number of cars/ origin from different types';
+502        run;
+NOTE: Listing image output written to ./ods_output/sgplot1.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+      
+
+503
+504        title;
+505
+506
+507        * task 3: Distribution of weight;
+508        proc sgplot data = project;
+509        histogram weight / binwidth = 2 nbins = 50 showbins scale = count;
+510        density weight / type = kernel;
+511        run;
+NOTE: Listing image output written to ./ods_output/sgplot2.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.41 seconds
+      cpu time            0.41 seconds
+      
+
+512
+513
+514        * task 4: box plot of weight by different origins or types;
+515        proc sgplot data = project;
+516        vbox weight / category = type;
+517        run;
+NOTE: Listing image output written to ./ods_output/sgplot3.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.03 seconds
+      cpu time            0.03 seconds
+      
+
+518
+519        proc sgplot data = project;
+520        vbox weight / category = origin;
+521        run;
+NOTE: Listing image output written to ./ods_output/sgplot4.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+522
+523        * task 5: panel: the relationship between MSRP and weight for different origin;
+524        proc sgpanel data = project;
+525        panelby origin / novarname spacing = 5;
+526        scatter x = weight y = MSRP;
+527        run;
+NOTE: Listing image output written to ./ods_output/sgpanel1.svg.
+NOTE: PROCEDURE SGPANEL used (Total process time):
+      real time           0.08 seconds
+      cpu time            0.08 seconds
+      
+

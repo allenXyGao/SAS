@@ -1,0 +1,312 @@
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     1
+
+                                                                                               M
+                                                  D                      E          H          P
+                                                  r                      n     C    o          G           W
+                                                  i                      g     y    r     M    _           h
+                                                  v               I      i     l    s     P    H           e
+                                           O      e               n      n     i    e     G    i     W     e     L
+                        M                  r      T               v      e     n    p     _    g     e     l     e
+            M           o          T       i      r       M       o      S     d    o     C    h     i     b     n
+      O     a           d          y       g      a       S       i      i     e    w     i    w     g     a     g
+      b     k           e          p       i      i       R       c      z     r    e     t    a     h     s     t
+      s     e           l          e       n      n       P       e      e     s    r     y    y     t     e     h
+
+     53   Make D   C273 4dr      Sedan    USA   Front   29565   26017   2.4    6   228   24   30   2800   105   196
+     54   Make D   C703 4dr      Sedan    USA   Rear    22175   19514   2.8    6   231   24   29   3615   100   173
+     55   Make D   E518 Wagon    Wagon    USA   All     24975   21978   2.5    6   182   17   27   3370   104   181
+     56   Make D   E754 2dr      Sports   USA   Rear    49675   44210   3.5    8   265   20   22   3590   105   171
+     57   Make D   E950 SUV      SUV      USA   All     36590   32931   4.0    8   191   17   20   4550   104   197
+     58   Make D   G101 4dr      Sedan    USA   Front   19810   18027   2.3    6   197   23   27   3190   107   192
+     59   Make D   G531 4dr      Sedan    USA   Front   31200   28392   2.7    6   200   23   26   3535   102   182
+     60   Make D   M359 4dr      Sedan    USA   Front   21445   19086   2.7    6   196   21   31   2840   104   178
+     61   Make D   M789 4dr      Sedan    USA   Rear    27050   24074   2.5    6   199   21   30   3650   111   194
+     62   Make D   M829 4dr      Sedan    USA   Rear    28835   25663   2.3    6   192   22   32   3110   109   175
+     63   Make D   R136 SUV      SUV      USA   All     27470   24997   3.7    8   208   13   22   4815   115   179
+     64   Make D   S187 4dr      Sedan    USA   Front   24690   22714   2.1    6   165   20   28   2765   106   187
+     65   Make D   S617 4dr      Sedan    USA   All     30295   27871   2.4    6   168   19   27   3575   101   190
+     66   Make D   T432 Wagon    Wagon    USA   Front   24095   22167   2.8    6   210   20   26   3455   105   187
+     67   Make D   T668 2dr      Sports   USA   All     54795   48219   3.2    8   257   16   28   3795    94   188
+     68   Make D   V445 4dr      Sedan    USA   Front   26325   23692   2.4    6   164   18   32   2880   103   173
+     69   Make D   V875 4dr      Sedan    USA   Front   31930   28737   2.8    6   167   18   31   3225   103   176
+     70   Make D   V915 4dr      Sedan    USA   Rear    27930   25137   2.0    6   160   18   33   3150   108   184
+     71   Make E   A224 4dr      Sedan    USA   Front   29590   26335   2.4    6   192   24   30   2905   109   195
+     72   Make E   A654 4dr      Sedan    USA   Rear    22195   19753   2.2    6   196   24   29   3715   108   184
+     73   Make E   C469 Wagon    Wagon    USA   Front   22000   19580   2.6    6   164   24   28   3075   108   181
+     74   Make E   C705 2dr      Sports   USA   Rear    39700   35730   3.5    8   279   20   22   2755    97   170
+     75   Make E   E482 4dr      Sedan    USA   All     25440   23404   2.2    6   165   22   26   3640   110   181
+     76   Make E   E912 4dr      Sedan    USA   Front   23830   21923   2.5    6   169   22   26   3365   106   184
+     77   Make E   E952 4dr      Sedan    USA   Front   19830   18243   2.4    6   162   22   27   3290   111   178
+     78   Make E   G259 SUV      SUV      USA   Front   29465   26223   3.8    8   254   14   17   4865   105   182
+     79   Make E   K310 4dr      Sedan    USA   Front   21465   19318   2.1    6   229   21   32   2940   100   177
+     80   Make E   K740 4dr      Sedan    USA   Front   27075   24367   2.5    6   233   20   31   3750   108   193
+     81   Make E   M555 Wagon    Wagon    USA   Front   22875   20587   2.9    6   224   21   29   2990   107   189
+     82   Make E   M791 2dr      Sports   USA   Rear    44795   40763   3.2    8   287   17   23   3650    96   179
+     83   Make E   M987 SUV      SUV      USA   Front   28495   26215   3.8    8   288   13   22   4335   107   178
+     84   Make E   R138 4dr      Sedan    USA   Front   24710   21744   2.1    6   225   19   29   2865   110   186
+     85   Make E   R568 4dr      Sedan    USA   Rear    30320   26681   2.5    6   228   19   28   3675   109   189
+     86   Make E   T396 4dr      Sedan    USA   Front   26345   23973   2.4    6   197   25   33   2980   111   198
+     87   Make E   T826 4dr      Sedan    USA   Front   31955   29079   2.2    6   201   25   32   3330   107   175
+     88   Make E   T866 4dr      Sedan    USA   Front   27955   25439   2.1    6   194   18   26   3250   100   183
+     89   Make E   V173 SUV      SUV      USA   All     38585   33954   3.5    8   271   18   24   4600   106   173
+     90   Make F   A248 Pickup   Truck    USA   All     31770   27957   4.8   12   214   15   17   4575   124   221
+     91   Make F   C433 4dr      Sedan    USA   Rear    25465   22409   2.2    6   199   21   27   3120   102   180
+     92   Make F   C863 4dr      Sedan    USA   Front   23855   20992   2.6    6   203   21   26   3465   110   195
+     93   Make F   C903 4dr      Sedan    USA   Front   19855   17472   3.2    8   195   22   28   3390   107   177
+     94   Make F   E210 SUV      SUV      USA   All     30490   27441   3.8    8   243   14   18   4385   113   181
+     95   Make F   E556 Pickup   Truck    USA   All     30485   27741   4.2    8   271   12   23   3990   130   208
+     96   Make F   G261 4dr      Sedan    USA   Front   21490   19555   2.2    6   194   20   32   3040   104   189
+     97   Make F   G691 4dr      Sedan    USA   Front   27100   24661   1.9    4   198   20   31   2770   100   192
+     98   Make F   K506 Wagon    Wagon    USA   All     25115   22854   2.3    6   206   20   30   3830    99   188
+     99   Make F   K742 2dr      Sports   USA   Rear    34815   32029   3.3    8   317   16   24   2820   104   178
+    100   Make F   M519 4dr      Sedan    USA   Rear    30340   27002   1.9    4   167   18   29   3775   101   189
+    101   Make F   M949 4dr      Sedan    USA   Front   22950   20425   2.3    6   171   18   28   3505   109   178
+    102   Make F   M989 4dr      Sedan    USA   Front   24735   22014   2.1    6   163   19   29   3430   106   185
+    103   Make F   R296 SUV      SUV      USA   All     39365   35822   3.5    8   225   18   20   4650   112   189
+    104   Make F   R852 Pickup   Truck    USA   Rear    31125   28635   4.8   12   183   14   16   5395   123   214
+    105   Make F   S347 4dr      Sedan    USA   All     20585   18938   1.9    4   162   25   27   3080   103   197
+    106   Make F   S777 4dr      Sedan    USA   Front   31975   29417   2.3    6   166   24   33   2810   111   174
+    107   Make F   T124 SUV      SUV      USA   All     39610   35252   3.5    8   260   17   19   4120   110   198
+    108   Make F   T592 Wagon    Wagon    USA   Front   25995   23915   2.6    6   178   17   31   3745   103   183
+    109   Make F   T828 2dr      Sports   USA   All     52695   46371   3.0    6   309   21   25   3715   103   172
+    110   Make F   V175 4dr      Sedan    USA   Front   29610   26649   3.2    8   226   23   31   3005   105   194
+    111   Make F   V605 4dr      Sedan    USA   Front   22220   19998   2.2    6   230   23   30   2730   100   183
+    112   Make G   A384 4dr      Sedan    USA   Rear    25485   22681   2.2    6   164   21   28   3220   106   179
+    113   Make G   A814 4dr      Sedan    USA   Front   31095   27674   2.0    6   168   21   27   2945   106   194
+    114   Make G   C161 SUV      SUV      USA   All     31510   28674   3.3    8   197   13   19   3905   105   180
+    115   Make G   C629 Wagon    Wagon    USA   All     23895   21266   2.4    6   219   21   25   3365   106   191
+    116   Make G   C865 2dr      Sports   USA   Rear    37595   33835   3.3    8   347   17   27   3775    95   180
+    117   Make G   E212 4dr      Sedan    USA   All     21515   19793   2.2    6   228   19   33   3140   108   188
+    118   Make G   E642 4dr      Sedan    USA   Front   27120   24950   2.0    6   232   19   32   2870   108   191
+    119   Make G   K470 4dr      Sedan    USA   Front   30365   27328   1.9    4   227   18   29   3255   105   174
+    120   Make G   K900 4dr      Sedan    USA   Front   22970   20673   2.3    6   231   25   28   3605   105   177
+    121   Make G   K940 4dr      Sedan    USA   Front   24755   22279   2.2    6   223   18   30   3530   110   184
+    122   Make G   M247 SUV      SUV      USA   Front   40390   37158   3.6    8   214   18   20   4170   104   175
+    123   Make G   R298 4dr      Sedan    USA   Rear    20605   18132   1.9    4   196   24   26   3180   107   196
+    124   Make G   R728 4dr      Sedan    USA   Front   32000   28160   2.3    6   200   24   26   2910   107   186
+    125   Make G   S543 Wagon    Wagon    USA   Front   23015   20253   2.1    6   155   24   26   3450   107   182
+    126   Make G   S779 2dr      Sports   USA   Rear    42715   38016   3.0    6   339   20   26   2880    96   171
+    127   Make G   T126 4dr      Sedan    USA   Front   29635   26967   1.9    4   191   23   32   3565   109   179
+    128   Make G   T556 4dr      Sedan    USA   Front   22240   20238   2.3    6   195   22   31   2830   109   182
+    129   Make G   T986 4dr      Sedan    USA   All     27850   25343   2.0    6   199   22   30   3645   104   186
+    130   Make G   V333 SUV      SUV      USA   All     31270   27517   3.3    8   197   15   21   4435   104   183
+    131   Make H   A580 Wagon    Wagon    USA   Front   34920   31428   2.4    6   201   20   26   3070   110   190
+    132   Make H   A816 2dr      Sports   USA   Rear    50620   46064   4.2    8   360   16   28   2940    99   179
+    133   Make H   C123 4dr      Sedan    USA   Rear    19750   17380   3.2    8   201   18   32   3780   107   179
+    134   Make H   C163 4dr      Sedan    USA   Rear    28750   25300   3.0    6   193   19   26   3240   104   187
+    135   Make H   C593 4dr      Sedan    USA   Front   27145   23887   2.0    6   197   19   33   2970   100   190
+    136   Make H   E370 SUV      SUV      USA   All     42385   38146   4.4    8   260   19   24   4220   111   191
+    137   Make H   G285 Pickup   Truck    USA   Rear    32670   29403   3.7    8   203   19   21   5335   131   202
+    138   Make H   G421 4dr      Sedan    USA   Front   30385   27650   2.0    6   166   25   30   3355   102   173
+    139   Make H   G851 4dr      Sedan    USA   All     22995   20925   3.2    8   170   25   29   3705   109   176
+    140   Make H   K198 SUV      SUV      USA   All     41410   36440   4.4    8   294   17   21   5225   109   174
+    141   Make H   K666 Wagon    Wagon    USA   Front   21795   19833   2.1    6   169   17   27   2985   109   185
+    142   Make H   K902 2dr      Sports   USA   Rear    45495   41855   3.1    6   368   21   23   3835   102   174
+    143   Make H   M249 4dr      Sedan    USA   Rear    20630   18360   1.9    4   161   24   27   3280   103   196
+    144   Make H   M593 Pickup   Truck    USA   All     31385   27618   4.0    8   260   17   19   4750   125   202
+    145   Make H   M679 4dr      Sedan    USA   Front   26240   23353   3.1    6   165   23   26   3010   111   185
+    146   Make H   S507 4dr      Sedan    USA   Front   22265   20483   3.1    6   229   22   31   2935   101   181
+    147   Make H   S937 4dr      Sedan    USA   Rear    27875   25645   2.1    6   233   21   31   3745   108   197
+    148   Make H   S977 4dr      Sedan    USA   All     29655   27282   1.9    4   225   22   32   3665   105   178
+    149   Make H   T284 SUV      SUV      USA   All     32290   28738   3.3    8   277   14   22   3955   108   182
+    150   Make H   V335 4dr      Sedan    USA   Front   25510   22959   3.1    6   224   20   29   3320   102   190
+    151   Make H   V765 4dr      Sedan    USA   Front   31115   28003   2.0    6   228   20   28   3050   110   193
+    152   Make H   V889 Pickup   Truck    USA   All     32030   28506   4.5    8   290   18   20   4590   126   222
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     2
+
+                                    Drive               Engine                      MPG_   MPG_
+Obs  Make    Model     Type  Origin Train  MSRP Invoice  Size  Cylinders Horsepower City Highway Weight Wheelbase Length
+
+ 53 Make D C273 4dr   Sedan   USA   Front 29565  26017    2.4      6         228     24     30    2800     105      196
+ 54 Make D C703 4dr   Sedan   USA   Rear  22175  19514    2.8      6         231     24     29    3615     100      173
+ 55 Make D E518 Wagon Wagon   USA   All   24975  21978    2.5      6         182     17     27    3370     104      181
+ 58 Make D G101 4dr   Sedan   USA   Front 19810  18027    2.3      6         197     23     27    3190     107      192
+ 59 Make D G531 4dr   Sedan   USA   Front 31200  28392    2.7      6         200     23     26    3535     102      182
+ 60 Make D M359 4dr   Sedan   USA   Front 21445  19086    2.7      6         196     21     31    2840     104      178
+ 61 Make D M789 4dr   Sedan   USA   Rear  27050  24074    2.5      6         199     21     30    3650     111      194
+ 62 Make D M829 4dr   Sedan   USA   Rear  28835  25663    2.3      6         192     22     32    3110     109      175
+ 64 Make D S187 4dr   Sedan   USA   Front 24690  22714    2.1      6         165     20     28    2765     106      187
+ 65 Make D S617 4dr   Sedan   USA   All   30295  27871    2.4      6         168     19     27    3575     101      190
+ 66 Make D T432 Wagon Wagon   USA   Front 24095  22167    2.8      6         210     20     26    3455     105      187
+ 68 Make D V445 4dr   Sedan   USA   Front 26325  23692    2.4      6         164     18     32    2880     103      173
+ 69 Make D V875 4dr   Sedan   USA   Front 31930  28737    2.8      6         167     18     31    3225     103      176
+ 70 Make D V915 4dr   Sedan   USA   Rear  27930  25137    2.0      6         160     18     33    3150     108      184
+ 71 Make E A224 4dr   Sedan   USA   Front 29590  26335    2.4      6         192     24     30    2905     109      195
+ 72 Make E A654 4dr   Sedan   USA   Rear  22195  19753    2.2      6         196     24     29    3715     108      184
+ 73 Make E C469 Wagon Wagon   USA   Front 22000  19580    2.6      6         164     24     28    3075     108      181
+ 75 Make E E482 4dr   Sedan   USA   All   25440  23404    2.2      6         165     22     26    3640     110      181
+ 76 Make E E912 4dr   Sedan   USA   Front 23830  21923    2.5      6         169     22     26    3365     106      184
+ 77 Make E E952 4dr   Sedan   USA   Front 19830  18243    2.4      6         162     22     27    3290     111      178
+ 79 Make E K310 4dr   Sedan   USA   Front 21465  19318    2.1      6         229     21     32    2940     100      177
+ 80 Make E K740 4dr   Sedan   USA   Front 27075  24367    2.5      6         233     20     31    3750     108      193
+ 81 Make E M555 Wagon Wagon   USA   Front 22875  20587    2.9      6         224     21     29    2990     107      189
+ 84 Make E R138 4dr   Sedan   USA   Front 24710  21744    2.1      6         225     19     29    2865     110      186
+ 85 Make E R568 4dr   Sedan   USA   Rear  30320  26681    2.5      6         228     19     28    3675     109      189
+ 86 Make E T396 4dr   Sedan   USA   Front 26345  23973    2.4      6         197     25     33    2980     111      198
+ 87 Make E T826 4dr   Sedan   USA   Front 31955  29079    2.2      6         201     25     32    3330     107      175
+ 88 Make E T866 4dr   Sedan   USA   Front 27955  25439    2.1      6         194     18     26    3250     100      183
+ 91 Make F C433 4dr   Sedan   USA   Rear  25465  22409    2.2      6         199     21     27    3120     102      180
+ 92 Make F C863 4dr   Sedan   USA   Front 23855  20992    2.6      6         203     21     26    3465     110      195
+ 96 Make F G261 4dr   Sedan   USA   Front 21490  19555    2.2      6         194     20     32    3040     104      189
+ 98 Make F K506 Wagon Wagon   USA   All   25115  22854    2.3      6         206     20     30    3830      99      188
+101 Make F M949 4dr   Sedan   USA   Front 22950  20425    2.3      6         171     18     28    3505     109      178
+102 Make F M989 4dr   Sedan   USA   Front 24735  22014    2.1      6         163     19     29    3430     106      185
+106 Make F S777 4dr   Sedan   USA   Front 31975  29417    2.3      6         166     24     33    2810     111      174
+108 Make F T592 Wagon Wagon   USA   Front 25995  23915    2.6      6         178     17     31    3745     103      183
+109 Make F T828 2dr   Sports  USA   All   52695  46371    3.0      6         309     21     25    3715     103      172
+111 Make F V605 4dr   Sedan   USA   Front 22220  19998    2.2      6         230     23     30    2730     100      183
+112 Make G A384 4dr   Sedan   USA   Rear  25485  22681    2.2      6         164     21     28    3220     106      179
+113 Make G A814 4dr   Sedan   USA   Front 31095  27674    2.0      6         168     21     27    2945     106      194
+115 Make G C629 Wagon Wagon   USA   All   23895  21266    2.4      6         219     21     25    3365     106      191
+117 Make G E212 4dr   Sedan   USA   All   21515  19793    2.2      6         228     19     33    3140     108      188
+118 Make G E642 4dr   Sedan   USA   Front 27120  24950    2.0      6         232     19     32    2870     108      191
+120 Make G K900 4dr   Sedan   USA   Front 22970  20673    2.3      6         231     25     28    3605     105      177
+121 Make G K940 4dr   Sedan   USA   Front 24755  22279    2.2      6         223     18     30    3530     110      184
+124 Make G R728 4dr   Sedan   USA   Front 32000  28160    2.3      6         200     24     26    2910     107      186
+125 Make G S543 Wagon Wagon   USA   Front 23015  20253    2.1      6         155     24     26    3450     107      182
+126 Make G S779 2dr   Sports  USA   Rear  42715  38016    3.0      6         339     20     26    2880      96      171
+128 Make G T556 4dr   Sedan   USA   Front 22240  20238    2.3      6         195     22     31    2830     109      182
+129 Make G T986 4dr   Sedan   USA   All   27850  25343    2.0      6         199     22     30    3645     104      186
+131 Make H A580 Wagon Wagon   USA   Front 34920  31428    2.4      6         201     20     26    3070     110      190
+134 Make H C163 4dr   Sedan   USA   Rear  28750  25300    3.0      6         193     19     26    3240     104      187
+135 Make H C593 4dr   Sedan   USA   Front 27145  23887    2.0      6         197     19     33    2970     100      190
+138 Make H G421 4dr   Sedan   USA   Front 30385  27650    2.0      6         166     25     30    3355     102      173
+141 Make H K666 Wagon Wagon   USA   Front 21795  19833    2.1      6         169     17     27    2985     109      185
+142 Make H K902 2dr   Sports  USA   Rear  45495  41855    3.1      6         368     21     23    3835     102      174
+145 Make H M679 4dr   Sedan   USA   Front 26240  23353    3.1      6         165     23     26    3010     111      185
+146 Make H S507 4dr   Sedan   USA   Front 22265  20483    3.1      6         229     22     31    2935     101      181
+147 Make H S937 4dr   Sedan   USA   Rear  27875  25645    2.1      6         233     21     31    3745     108      197
+150 Make H V335 4dr   Sedan   USA   Front 25510  22959    3.1      6         224     20     29    3320     102      190
+151 Make H V765 4dr   Sedan   USA   Front 31115  28003    2.0      6         228     20     28    3050     110      193
+153 Make I A114 4dr   Sedan   USA   Rear  28775  25609    3.1      6         227     18     26    2725     108      186
+154 Make I A544 4dr   Sedan   USA   Front 27165  24176    2.0      6         231     18     26    3070     104      175
+157 Make I E372 4dr   Sedan   USA   Front 30410  27977    2.8      6         226     24     31    3460     106      198
+160 Make I G617 Wagon Wagon   USA   All   32820  30194    2.2      6         151     17     28    3825     105      184
+162 Make I K160 4dr   Sedan   USA   Front 24650  22185    2.1      6         202     22     26    2840     102      187
+163 Make I K200 4dr   Sedan   USA   Front 20655  18589    2.8      6         195     23     28    3380     107      195
+167 Make I R458 4dr   Sedan   USA   Front 22290  19615    3.1      6         194     21     32    3495     105      181
+168 Make I R888 4dr   Sedan   USA   Rear  27895  24547    2.1      6         197     21     31    2760     104      196
+172 Make I T286 4dr   Sedan   USA   Front 25530  23232    3.1      6         163     20     29    3420     106      189
+174 Make I T716 4dr   Sedan   USA   All   31140  28337    2.1      6         167     19     28    3150     106      193
+232 Make M A434 4dr   Sedan   USA   Front 26350  23451    2.7      6         196     20     30    2890     103      192
+233 Make M A864 4dr   Sedan   USA   Front 31960  28444    2.5      6         200     20     29    3705     110      196
+234 Make M E222 4dr   Sedan   USA   Rear  20595  18947    2.8      6         199     18     33    3355     100      182
+235 Make M E262 4dr   Sedan   USA   Rear  29595  27227    2.7      6         191     19     27    2815     105      189
+236 Make M E692 4dr   Sedan   USA   Front 22205  20428    2.4      6         195     19     26    3625     100      178
+238 Make M K520 4dr   Sedan   USA   Front 31230  28107    2.4      6         164     25     31    2930     102      175
+239 Make M K950 4dr   Sedan   USA   All   23840  21456    2.8      6         168     25     30    3280     109      178
+241 Make M R308 4dr   Sedan   USA   Front 19690  17327    2.5      6         167     23     27    3395     111      190
+242 Make M R348 4dr   Sedan   USA   Rear  21475  18898    2.4      6         159     24     28    2855     104      198
+243 Make M R778 4dr   Sedan   USA   Front 27080  23830    2.8      6         163     23     27    3665     111      187
+245 Make M T136 4dr   Sedan   USA   Rear  28715  26130    2.5      6         231     21     32    3315     109      173
+246 Make M T606 4dr   Sedan   USA   Front 23110  21030    2.7      6         227     22     33    3590     101      184
+249 Make M V851 Wagon Wagon   USA   All   21735  19778    2.9      6         202     22     30    3605     100      196
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     3
+
+                                                    Obs     a     b
+
+                                                     1     31    76
+                                                     2     76    92
+                                                     3     62    37
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     4
+
+                                                   The FREQ Procedure
+
+                                                  Number of cylinders
+
+                                                                   Cumulative    Cumulative
+                             Cylinders    Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                                     4           2        2.00             2         2.00
+                                     6          70       70.00            72        72.00
+                                     8          27       27.00            99        99.00
+                                    12           1        1.00           100       100.00
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     5
+
+------------------------------------------------ Number of cylinders=4 -------------------------------------------------
+
+                                                  The MEANS Procedure
+
+                                      Analysis Variable : Weight Weight in pounds
+
+                                                              Mean
+                                                      ------------
+                                                           3272.50
+                                                      ------------
+
+
+------------------------------------------------ Number of cylinders=6 -------------------------------------------------
+
+                                      Analysis Variable : Weight Weight in pounds
+
+                                                              Mean
+                                                      ------------
+                                                           3273.14
+                                                      ------------
+
+
+------------------------------------------------ Number of cylinders=8 -------------------------------------------------
+
+                                      Analysis Variable : Weight Weight in pounds
+
+                                                              Mean
+                                                      ------------
+                                                           4046.67
+                                                      ------------
+
+
+------------------------------------------------ Number of cylinders=12 ------------------------------------------------
+
+                                      Analysis Variable : Weight Weight in pounds
+
+                                                              Mean
+                                                      ------------
+                                                           4575.00
+                                                      ------------
+
+
+                                       Average weight of cars with cylinders = 4                                       6
+                                                                                08:17 Wednesday, December 30, 2026
+
+                                                  The MEANS Procedure
+
+                                      Analysis Variable : Weight Weight in pounds
+
+                                                              Mean
+                                                      ------------
+                                                           3236.80
+                                                      ------------
+
+
+                                       Average weight of cars with cylinders = 6                                       7
+                                                                                08:17 Wednesday, December 30, 2026
+
+                                                  The MEANS Procedure
+
+                                      Analysis Variable : Weight Weight in pounds
+
+                                                              Mean
+                                                      ------------
+                                                           3256.85
+                                                      ------------
+
+
+                                       Average weight of cars with cylinders = 8                                       8
+                                                                                08:17 Wednesday, December 30, 2026
+
+                                                  The MEANS Procedure
+
+                                      Analysis Variable : Weight Weight in pounds
+
+                                                              Mean
+                                                      ------------
+                                                           4091.50
+                                                      ------------
+

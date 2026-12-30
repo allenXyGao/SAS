@@ -1,0 +1,489 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /*examples in time series*/
+4
+5          data example1;
+6          input price;
+7          time = intnx('month', '01jan2006'd, _n_-1);
+8          format time monyy.;
+9          cards;
+15         ;
+16         run;
+
+NOTE: The data set WORK.EXAMPLE1 has 5 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+17
+18         proc print data = example1;
+19         run;
+
+NOTE: There were 5 observations read from the data set WORK.EXAMPLE1.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+20
+21         /*log transformation*/
+22         data example2;
+23         input price;
+24         logprice = log(price);
+25         time = intnx('month', '01jan2006'd, _n_-1);
+26         format time monyy.;
+27         cards;
+33         ;
+34         run;
+
+NOTE: The data set WORK.EXAMPLE2 has 5 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+35         proc print data = example2;
+36         run;
+
+NOTE: There were 5 observations read from the data set WORK.EXAMPLE2.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+37
+38         /*subset of data*/
+39         data sub;
+40         set example2;
+41         keep time logprice;
+42         where time >= '01mar2006'd;
+43         run;
+
+NOTE: There were 3 observations read from the data set WORK.EXAMPLE2.
+      WHERE time>='01MAR2006'D;
+NOTE: The data set WORK.SUB has 3 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+44
+45         proc print data = sub;
+46         run;
+
+NOTE: There were 3 observations read from the data set WORK.SUB.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+47
+48
+49         /*missing data imputation*/
+50         data example4;
+51         input price;
+52         time = intnx('month', '01jan2006'd, _n_+1);
+53         format time date.;
+54         cards;
+60         ;
+61         run;
+
+NOTE: The data set WORK.EXAMPLE4 has 5 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+62         proc expand data = example4 out = complete;
+63         id time;
+64         proc print data = example4;
+NOTE: The data set WORK.COMPLETE has 5 observations and 2 variables.
+NOTE: PROCEDURE EXPAND used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+65         proc print data = complete;
+
+NOTE: There were 5 observations read from the data set WORK.EXAMPLE4.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+66         run;
+
+NOTE: There were 5 observations read from the data set WORK.COMPLETE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+67
+68
+69         /*draw time series plots*/
+70         data example;
+71         input price1 price2;
+72         time = intnx('month', '01jan2005'd, _n_-1);
+73         format time date.;
+74         cards;
+81         ;
+
+NOTE: The data set WORK.EXAMPLE has 6 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+82         proc gplot data = example;
+83         plot price1*time = 1 price2*time = 2 / overlay;
+84         symbol1 c = black v = star i = join;
+85         symbol2 c = red v = circle i = spline;
+86         run;
+87
+88
+89         /*stationary test*/
+90         data example;
+NOTE: PROCEDURE GPLOT used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+      
+
+91         input freq@@;
+92         year = intnx('year', '01jan1970'd, _n_-1);
+93         format year year4.;
+94         cards;
+98         ;
+99
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.EXAMPLE has 38 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+100        proc arima data = example;
+101        identify var = freq;
+102        run;
+103
+104
+105
+106        /*random test*/
+107        data a;
+NOTE: PROCEDURE ARIMA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+108        do time = 50 to 1000 by 1;
+109        noise = rannor(123);
+110        if time > 0 then output;
+111        end;
+112
+113        proc gplot;
+
+NOTE: The data set WORK.A has 951 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+114        plot noise * time;
+115        symbol v = none i = join c = red;
+116
+117        proc arima data = a;
+NOTE: PROCEDURE GPLOT used (Total process time):
+      real time           0.03 seconds
+      cpu time            0.03 seconds
+      
+
+118        identify var = noise;
+119        run;
+120
+121
+122        /*fit a linear trend*/
+123        data example;
+NOTE: PROCEDURE ARIMA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+124        input x@@;
+125        t = _n_;
+126        cards;
+129        ;
+130        run;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.EXAMPLE has 12 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+131        proc arima data = example;
+132        identify var = x;
+133        run;
+134        proc autoreg data = example;
+NOTE: PROCEDURE ARIMA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+135        model x  = t;
+136        run;
+NOTE: PROCEDURE AUTOREG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+137
+138
+139        /*nonlinear trend fit*/
+140        data nonlinear;
+141        input x@@;
+142        t = _n_;
+143        cards;
+146        ;
+147
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.NONLINEAR has 13 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+148        proc gplot data = nonlinear;
+149        plot x*t;
+150        symbol c = red v = none i = join;
+151        run;
+152
+153        /*gauss-iterative method, other methods: newton, grandient */
+154        proc nlin method = gauss;
+NOTE: PROCEDURE GPLOT used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+155        model x = a*t + b ** t;
+156        /*define estimated parameters and initialize these parameters*/
+157        parameters a = 0.1 b=1.1;
+158        /*forst derivatives in terms of a and b*/
+159        der.a = t;
+160        der.b = t * b ** (t-1);
+161        /*output results into a new dataset: out, out contains t, x nd xhat (fitted value) */
+162        output predicted=xhat out =out;
+163        run;
+NOTE: PROCEDURE NLIN used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+164
+165        /*comapre the original plot and the fitted plot*/
+166        proc gplot data = out;
+167        plot x*t = 1 xhat*t=2 / overlay;
+168        symbol1 c = black i = none v = star;
+169        symbol2 c = red i = join v = none;
+170        run;
+171
+172
+173        /*fit arima model
+174        ARMA model is a special case of ARIMA model. Both of them are in the proc ARIMA
+175        */
+176        data example5;
+NOTE: PROCEDURE GPLOT used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+177        input x@@;
+178        difx = dif(x);
+179        t = _n_;
+180        cards;
+186        ;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.EXAMPLE5 has 40 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+187        proc gplot;
+188        plot x*t;
+189        symbol v=star c=black i = join;
+190        run;
+191
+192        proc gplot;
+NOTE: PROCEDURE GPLOT used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+193        plot difx * t;
+194        run;
+195
+196        proc arima data = example5;
+NOTE: PROCEDURE GPLOT used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+197        identify var=x(1);
+198        estimate p = 1;
+199        forecast lead = 5 id = t;
+200        run;
+201
+202
+203        /*example of fitting auto-regression model*/
+204        /*step1: create data set and draw time-series plot*/
+205        data example2;
+NOTE: PROCEDURE ARIMA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+206        input x@@;
+207        t = _n_;
+208        cards;
+216        ;
+217
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.EXAMPLE2 has 42 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+218        proc gplot;
+219        plot x*t;
+220        symbol c=black i = join v=star;
+221        run;
+222
+223
+224        /*step2: bulid a time-dependent model*/
+225        proc autoreg data = example2;
+NOTE: PROCEDURE GPLOT used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+226        /*t is the independent variable and x is the dependent variable, we build a linear model:
+227        x_t = a + bt + u_t, where {u_t} is the residual series;*/
+228        model x = t / dwprob;
+229        run;
+NOTE: PROCEDURE AUTOREG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+230
+231        /*we focus on the result of D-W(Durbin-Watson) test
+232        and found that the statistic of DW test is 0.7628 > 0 and p-value < 0.01
+233        which represents that the residuals are significally positive correlated.
+234        hence we should fit autoregression model for the residuals
+235        */
+236
+237        /*step3: fit autogression model for residuals*/
+238        proc autoreg data = example2;
+239        /*x_t = a + b*t + u_t,
+240        where u_t = -r1*u_{t-1} - r2*u_{t-2} - r3*u_{t-3} - ... - r4*u_{t-5} + epsilon_t*/
+241        model x = t / nlag = 5 backstep method=ml;
+242        /*backstep is use to pick parameters that are significant; ml: use Maximum likelihood method to estimate parameters*/
+243        run;
+NOTE: PROCEDURE AUTOREG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+244
+245        /*
+246        based on the report of Backward Elimination of Autoregressive Terms: we found that only the 1st lag term is significant, so we
+247        delete the rest of lag terms, and got the estimation of 1st lag term: phi_1 = - 0.603.
+248        So u_t = 0.603*u_{t-1} + epsilon_t
+249        */
+250
+251
+252
+253        /*step4: fit the final model*/
+254        proc autoreg data = example2;
+255        model x = t / nlag=5 backstep method = ml noint;
+256        /* the results that we want to output are
+257        (1). P option: the estimation of paraemters; (2). PM option: the fitted value of linear trend */
+258        output out = out p = xp pm = trend;
+259        run;
+NOTE: The data set WORK.OUT has 42 observations and 4 variables.
+NOTE: PROCEDURE AUTOREG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+260
+261        /*the final model can be expressed as:
+262        x_t = 2.76 * t + u_t
+263        u_t = 0.688 * u_{t-1} + epsilon_t
+264        epsilon_t i.i.d. ~ N(0, 250.9)
+265        */
+266
+267
+268        /*step5: visualize*/
+269        proc gplot data = out;
+270        plot x*t = 2 xp*t=3 trend*t = 4/overlay;
+271        symbol2 v = star i = none c = black;
+272        symbol3 v = none i = join c = red w =2 l = 3;
+273        symbol4 v = none i = join c = green w = 2;
+274        run;
+275
+276
+277        /*fit a dependent-lagged mdoel*/
+278        data example2_lag;
+NOTE: PROCEDURE GPLOT used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+279        input x@@;
+280        t = _n_;
+281        lagx = lag(x);
+282        cards;
+290        ;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.EXAMPLE2_LAG has 42 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+291        proc autoreg data = example2_lag;
+292        model x = lagx / lagdep = lagx noint;
+293        output out = out p = xp;
+294        run;
+NOTE: The data set WORK.OUT has 42 observations and 4 variables.
+NOTE: PROCEDURE AUTOREG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+295
+296        proc gplot data = out;
+297        plot x*t = 2 xp*t = 3 / overlay;
+298        symbol2 v=star i=none c=black;
+299        symbol3 v=none i=join c=red w=2;
+300        run;
+301
+302
+303
+304
+305
+NOTE: PROCEDURE GPLOT used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
