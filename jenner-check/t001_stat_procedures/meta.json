@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_stat_procedures",
+  "source_file": "stat procedures.sas",
+  "source_blob_sha": "c27d096fea78afc72ce97b8f5867b713223dc12f",
+  "source_commit": "206405c48f906aac1b01fbda8079fd880dd4e396",
+  "notes": "Script unmodified; inline data / sashelp only."
+}

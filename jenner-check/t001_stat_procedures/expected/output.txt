@@ -1,0 +1,409 @@
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     1
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  score
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               74.6333333    Sum Observations          2239
+                            Std Deviation      12.5848385    Variance            158.378161
+                            Skewness           -0.3495061    Kurtosis            0.10385765
+                            Uncorrected SS         171697    Corrected SS        4592.96667
+                            Coeff Variation    16.8622222    Std Error Mean      2.29766665
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     74.63333     Std Deviation           12.58484
+                                 Median   74.50000     Variance               158.37816
+                                 Mode     73.00000     Range                   56.00000
+                                                       Interquartile Range     17.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  32.48223    Pr > |t|    <.0001
+                                    Sign           M        15    Pr >= |M|   <.0001
+                                    Signed Rank    S     232.5    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         100.0
+                                                 99%              100.0
+                                                 95%               92.0
+                                                 90%               90.0
+                                                 75% Q3            84.0
+                                                 50% Median        74.5
+                                                 25% Q1            67.0
+                                                 10%               56.0
+                                                 5%                54.0
+                                                 1%                44.0
+                                                 0% Min            44.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             44        6           87       21
+                                             54       24           90        5
+                                             56       20           90       13
+                                             56        1           92        9
+                                             64       28          100       23
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     2
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  score
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               74.6333333    Sum Observations          2239
+                            Std Deviation      12.5848385    Variance            158.378161
+                            Skewness           -0.3495061    Kurtosis            0.10385765
+                            Uncorrected SS         171697    Corrected SS        4592.96667
+                            Coeff Variation    16.8622222    Std Error Mean      2.29766665
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     74.63333     Std Deviation           12.58484
+                                 Median   74.50000     Variance               158.37816
+                                 Mode     73.00000     Range                   56.00000
+                                                       Interquartile Range     17.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  32.48223    Pr > |t|    <.0001
+                                    Sign           M        15    Pr >= |M|   <.0001
+                                    Signed Rank    S     232.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    -----p Value------
+
+                              Shapiro-Wilk          W     0.983032    Pr < W       0.8991
+                              Kolmogorov-Smirnov    D     0.115035    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.034383    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.226464    Pr > A-Sq   >0.2500
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         100.0
+                                                 99%              100.0
+                                                 95%               92.0
+                                                 90%               90.0
+                                                 75% Q3            84.0
+                                                 50% Median        74.5
+                                                 25% Q1            67.0
+                                                 10%               56.0
+                                                 5%                54.0
+                                                 1%                44.0
+                                                 0% Min            44.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             44        6           87       21
+                                             54       24           90        5
+                                             56       20           90       13
+                                             56        1           92        9
+                                             64       28          100       23
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     3
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  score
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               74.6333333    Sum Observations          2239
+                            Std Deviation      12.5848385    Variance            158.378161
+                            Skewness           -0.3495061    Kurtosis            0.10385765
+                            Uncorrected SS         171697    Corrected SS        4592.96667
+                            Coeff Variation    16.8622222    Std Error Mean      2.29766665
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     74.63333     Std Deviation           12.58484
+                                 Median   74.50000     Variance               158.37816
+                                 Mode     73.00000     Range                   56.00000
+                                                       Interquartile Range     17.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  32.48223    Pr > |t|    <.0001
+                                    Sign           M        15    Pr >= |M|   <.0001
+                                    Signed Rank    S     232.5    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         100.0
+                                                 99%              100.0
+                                                 95%               92.0
+                                                 90%               90.0
+                                                 75% Q3            84.0
+                                                 50% Median        74.5
+                                                 25% Q1            67.0
+                                                 10%               56.0
+                                                 5%                54.0
+                                                 1%                44.0
+                                                 0% Min            44.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             44        6           87       21
+                                             54       24           90        5
+                                             56       20           90       13
+                                             56        1           92        9
+                                             64       28          100       23
+
+
+
+
+      Fitted Normal Distribution for score
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        74.63333
+Std Dev     Sigma     12.58484
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.11503462   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.03438338   Pr > W-Sq     >0.250
+Anderson-Darling    A-Sq    0.22646399   Pr > A-Sq     >0.250
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0     44.00000     45.35662
+     5.0     54.00000     53.93312
+    10.0     56.00000     58.50521
+    25.0     67.00000     66.14499
+    50.0     74.50000     74.63333
+    75.0     84.00000     83.12168
+    90.0     90.00000     90.76145
+    95.0     92.00000     95.33355
+    99.0    100.00000    103.91005
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     4
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : score
+
+                                                            Lower 95%       Upper 95%
+                                    N            Mean     CL for Mean     CL for Mean
+                                   --------------------------------------------------
+                                   30      74.6333333      69.9340774      79.3325893
+                                   --------------------------------------------------
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     5
+
+                                                  The TTEST Procedure
+                                                    Variable:  score
+
+                                      N      Mean   Std Dev   Std Err   Minimum   Maximum
+                               --------  --------  --------  --------  --------  --------
+                                     30   74.6333   12.5848    2.2977   44.0000     100.0
+
+                                   Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                               --------  --------  --------  --------  --------  --------
+                                74.6333   69.9341   79.3326   12.5848   10.0227   16.9180
+
+                                                    DF   t Value  Pr > |t|
+                                              --------  --------  --------
+                                                    29      4.63    <.0001
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     6
+
+                                                  The TTEST Procedure
+                                               Difference:  semi - final
+
+                                      N      Mean   Std Dev   Std Err   Minimum   Maximum
+                               --------  --------  --------  --------  --------  --------
+                                     15   10.6000   17.9475    4.6340  -22.0000   46.0000
+
+                                   Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                               --------  --------  --------  --------  --------  --------
+                                10.6000    0.6610   20.5390   17.9475   13.1399   28.3051
+
+                                                    DF   t Value  Pr > |t|
+                                              --------  --------  --------
+                                                    14      2.29    0.0383
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     7
+
+                                                   The FREQ Procedure
+
+                                                Table of bustype by time
+
+                                          bustype     time
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |late    |on time |  Total
+                                          ---------+--------+--------+
+                                          express  |      3 |     11 |     14
+                                                   |  12.00 |  44.00 |  56.00
+                                                   |  21.43 |  78.57 |
+                                                   |  30.00 |  73.33 |
+                                          ---------+--------+--------+
+                                          regular  |      7 |      4 |     11
+                                                   |  28.00 |  16.00 |  44.00
+                                                   |  63.64 |  36.36 |
+                                                   |  70.00 |  26.67 |
+                                          ---------+--------+--------+
+                                          Total          10       15       25
+                                                      40.00    60.00   100.00
+
+                                        Statistics for Table of bustype by time
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     1      4.5725    0.0325
+                                 Likelihood Ratio Chi-Square    1      4.6817    0.0305
+                                 Continuity Adj. Chi-Square     1      2.9830    0.0841
+                                 Mantel-Haenszel Chi-Square     1      4.3896    0.0362
+                                 Phi Coefficient                      -0.4277
+                                 Contingency Coefficient               0.3932
+                                 Cramer's V                           -0.4277
+
+                                  WARNING: 25% of the cells have expected counts less
+                                           than 5. Chi-Square may not be a valid test.
+
+
+                                           Fisher's Exact Test
+                                           ----------------------------------
+                                           Cell (1,1) Frequency (F)         3
+                                           Left-sided Pr <= F          0.0416
+                                           Right-sided Pr >= F         0.9952
+
+                                           Table Probability (P)       0.0367
+                                           Two-sided Pr <= P           0.0486
+
+                                                    Sample Size = 25
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     8
+
+                                                   The CORR Procedure
+
+                                              2  Variables:  final    semi
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     final           15    69.33333    11.79386        1040    44.00000    87.00000
+                     semi            15    79.93333    11.34817        1199    56.00000   100.00000
+
+
+                                        Pearson Correlation Coefficients, N = 15
+                                              Prob > |r| under H0: Rho=0
+
+                                                         final          semi
+
+                                           final       1.00000      -0.20262
+                                                                      0.4689
+
+                                           semi       -0.20262       1.00000
+                                                        0.4689
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     9
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information         
+
+                                       Class       Levels  Values               
+                                       --------  --------  ---------------------
+                                       region           4  East North South West
+
+                                         Number of Observations Read        64
+                                         Number of Observations Used        64
+
+                                               Dependent Variable: height
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    region                   3       1963.2969        654.4323       7.93     0.0002
+                    Error                   60       4951.5625         82.5260
+                    Corrected Total         63       6914.8594
+
+                                   R-Square: 0.2839  Root MSE: 9.0844  Mean: 58.9531
+
+
+                                               Scheffe's Test for height
+
+                                Alpha                                          0.05
+                                Error Degrees of Freedom                       60
+                                Error Mean Square                              82.526042
+                                Critical Value of F                            2.75808
+                                Minimum Significant Difference                 9.2388
+
+                              Means with the same letter are not significantly different.
+
+                                      Scheffe Grouping         Mean      N  region
+
+                                              A      65.3125     16  East
+                                              A
+                                              A      60.3125     16  North
+                                              A
+                                              A      60.1250     16  West
+                                              B      50.0625     16  South
+
+

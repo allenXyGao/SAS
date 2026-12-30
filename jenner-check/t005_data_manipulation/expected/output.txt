@@ -1,0 +1,1110 @@
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     1
+
+                      Obs     Make     Model          Type     Origin     MSRP    Weight    Length
+
+                        1    Make A    G839 SUV       SUV      Asia      41670     5260       175
+                        2    Make A    S925 SUV       SUV      Asia      32550     3930       196
+                        3    Make B    A962 SUV       SUV      Europe    43665     5245       178
+                        4    Make B    R876 SUV       SUV      Europe    34790     4985       195
+                        5    Make C    G999 SUV       SUV      Europe    35570     5030       197
+                        6    Make C    V913 SUV       SUV      Europe    44690     4765       177
+                        7    Make D    E950 SUV       SUV      USA       36590     4550       197
+                        8    Make D    R136 SUV       SUV      USA       27470     4815       179
+                        9    Make E    G259 SUV       SUV      USA       29465     4865       182
+                       10    Make E    M987 SUV       SUV      USA       28495     4335       178
+                       11    Make E    V173 SUV       SUV      USA       38585     4600       173
+                       12    Make F    E210 SUV       SUV      USA       30490     4385       181
+                       13    Make F    A248 Pickup    Truck    USA       31770     4575       221
+                       14    Make F    E556 Pickup    Truck    USA       30485     3990       208
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     2
+
+                      Obs     Make     Model          Type     Origin     MSRP    Weight    Length
+
+                        1    Make A    S925 SUV       SUV      Asia      32550     3930       196
+                        2    Make F    E556 Pickup    Truck    USA       30485     3990       208
+                        3    Make E    M987 SUV       SUV      USA       28495     4335       178
+                        4    Make F    E210 SUV       SUV      USA       30490     4385       181
+                        5    Make D    E950 SUV       SUV      USA       36590     4550       197
+                        6    Make F    A248 Pickup    Truck    USA       31770     4575       221
+                        7    Make E    V173 SUV       SUV      USA       38585     4600       173
+                        8    Make C    V913 SUV       SUV      Europe    44690     4765       177
+                        9    Make D    R136 SUV       SUV      USA       27470     4815       179
+                       10    Make E    G259 SUV       SUV      USA       29465     4865       182
+                       11    Make B    R876 SUV       SUV      Europe    34790     4985       195
+                       12    Make C    G999 SUV       SUV      Europe    35570     5030       197
+                       13    Make B    A962 SUV       SUV      Europe    43665     5245       178
+                       14    Make A    G839 SUV       SUV      Asia      41670     5260       175
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     3
+
+                      Obs     Make     Model          Type     Origin     MSRP    Weight    Length
+
+                        1    Make A    G839 SUV       SUV      Asia      41670     5260       175
+                        2    Make A    S925 SUV       SUV      Asia      32550     3930       196
+                        3    Make B    A962 SUV       SUV      Europe    43665     5245       178
+                        4    Make B    R876 SUV       SUV      Europe    34790     4985       195
+                        5    Make C    G999 SUV       SUV      Europe    35570     5030       197
+                        6    Make C    V913 SUV       SUV      Europe    44690     4765       177
+                        7    Make D    E950 SUV       SUV      USA       36590     4550       197
+                        8    Make D    R136 SUV       SUV      USA       27470     4815       179
+                        9    Make E    G259 SUV       SUV      USA       29465     4865       182
+                       10    Make E    M987 SUV       SUV      USA       28495     4335       178
+                       11    Make E    V173 SUV       SUV      USA       38585     4600       173
+                       12    Make F    E210 SUV       SUV      USA       30490     4385       181
+                       13    Make F    A248 Pickup    Truck    USA       31770     4575       221
+                       14    Make F    E556 Pickup    Truck    USA       30485     3990       208
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     4
+
+                                                                    avg_
+                                                Obs     Make      weight
+
+                                                 1     Make A    3127.00
+                                                 2     Make B    3114.00
+                                                 3     Make C    3146.88
+                                                 4     Make D    3078.50
+                                                 5     Make E    3067.73
+                                                 6     Make F    3100.83
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     5
+
+                                                                         avg_
+                                           Obs     Make     Origin     length
+
+                                            1     Make A    Asia      184.000
+                                            2     Make B    Europe    181.400
+                                            3     Make C    Europe    180.600
+                                            4     Make D    USA       183.571
+                                            5     Make E    USA       185.143
+                                            6     Make F    USA       184.750
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     6
+
+                                                         avg_                 avg_
+                                     Obs     Make      weight    Origin     length
+
+                                      1     Make A    3127.00    Asia      184.000
+                                      2     Make B    3114.00    Europe    181.400
+                                      3     Make C    3146.88    Europe    180.600
+                                      4     Make D    3078.50    USA       183.571
+                                      5     Make E    3067.73    USA       185.143
+                                      6     Make F    3100.83    USA       184.750
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     7
+
+                                                 avg_                 avg_    num_    char_
+                             Obs     Make      weight    Origin     length    miss     miss
+
+                              1     Make A    3127.00    Asia      184.000      0       0
+                              2     Make B    3114.00    Europe    181.400      0       0
+                              3     Make C    3146.88    Europe    180.600      0       0
+                              4     Make D    3078.50    USA       183.571      0       0
+                              5     Make E    3067.73    USA       185.143      0       0
+                              6     Make F    3100.83    USA       184.750      0       0
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     8
+
+                                                   The FREQ Procedure
+
+                                                      Manufacturer
+
+                                                Make           Frequency
+                                                ------------------------
+                                                not missing           6
+
+                                                avg_weight     Frequency
+                                                ------------------------
+                                                not missing           6
+
+                                                    Region of origin
+
+                                                Origin         Frequency
+                                                ------------------------
+                                                not missing           6
+
+                                                avg_length     Frequency
+                                                ------------------------
+                                                not missing           6
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026     9
+
+                                                         avg_                 avg_
+                                     Obs     Make      weight    Origin     length
+
+                                      1     Make A    3127.00    Asia      184.000
+                                      2     Make B    3114.00    Europe    181.400
+                                      3     Make C    3146.88    Europe    180.600
+                                      4     Make D    3078.50    USA       183.571
+                                      5     Make E    3067.73    USA       185.143
+                                      6     Make F    3100.83    USA       184.750
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    10
+
+                                                                                               avg_
+           Obs     Make     Model          Type      Origin     MSRP    Weight    Length     weight    flag
+
+             1    Make A    A334 4dr       Sedan     Asia      24620     3545       178     3462.50    big
+             2    Make A    A764 4dr       Sedan     Asia      23010     3275       193     3462.50    small
+             3    Make A    E162 4dr       Sedan     Asia      20645     3470       174     3462.50    big
+             4    Make A    E592 4dr       Sedan     Asia      26255     3195       190     3462.50    small
+             5    Make A    G643 2dr       Sports    Asia      48970     3410       175     3462.50    small
+             6    Make A    G839 SUV       SUV       Asia      41670     5260       175     3462.50    big
+             7    Make A    K420 4dr       Sedan     Asia      29500     3585       186     3462.50    big
+             8    Make A    M471 2dr       Sports    Asia      49000     3835       184     3462.50    big
+             9    Make A    R248 4dr       Sedan     Asia      25525     3505       195     3462.50    big
+            10    Make A    R678 4dr       Sedan     Asia      31135     3235       198     3462.50    small
+            11    Make A    R718 4dr       Sedan     Asia      27135     3780       180     3462.50    big
+            12    Make A    S925 SUV       SUV       Asia      32550     3930       196     3462.50    big
+            13    Make A    T506 4dr       Sedan     Asia      21375     3160       181     3462.50    small
+            14    Make A    V321 Wagon     Wagon     Asia      25180     3210       177     3462.50    small
+            15    Make A    V557 2dr       Sports    Asia      43880     3615       167     3462.50    big
+            16    Make B    A962 SUV       SUV       Europe    43665     5245       178     3533.24    big
+            17    Make B    C113 4dr       Sedan     Europe    20670     3570       185     3533.24    big
+            18    Make B    C543 4dr       Sedan     Europe    26275     3300       189     3533.24    small
+            19    Make B    E594 2dr       Sports    Europe    38995     3675       187     3533.24    big
+            20    Make B    G371 4dr       Sedan     Europe    29520     3685       197     3533.24    big
+            21    Make B    M199 4dr       Sedan     Europe    25550     3610       194     3533.24    big
+            22    Make B    M629 4dr       Sedan     Europe    31155     3335       197     3533.24    small
+            23    Make B    R680 2dr       Sports    Europe    56875     3470       169     3533.24    small
+            24    Make B    R876 SUV       SUV       Europe    34790     4985       195     3533.24    big
+            25    Make B    S457 4dr       Sedan     Europe    21400     3260       180     3533.24    small
+            26    Make B    V285 4dr       Sedan     Europe    24640     3645       177     3533.24    big
+            27    Make B    V715 4dr       Sedan     Europe    23035     3375       192     3533.24    small
+            28    Make C    A494 4dr       Sedan     Europe    26300     3400       188     3533.24    small
+            29    Make C    A964 4dr       Sedan     Europe    20690     3050       185     3533.24    small
+            30    Make C    E322 4dr       Sedan     Europe    29545     3785       197     3533.24    big
+            31    Make C    E752 4dr       Sedan     Europe    22150     3515       174     3533.24    small
+            32    Make C    G999 SUV       SUV       Europe    35570     5030       197     3533.24    big
+            33    Make C    K150 4dr       Sedan     Europe    19785     3710       193     3533.24    big
+            34    Make C    K580 4dr       Sedan     Europe    31180     3435       182     3533.24    small
+            35    Make C    M395 Wagon     Wagon     Europe    26195     3585       179     3533.24    big
+            36    Make C    M631 2dr       Sports    Europe    46895     3735       168     3533.24    big
+            37    Make C    R838 4dr       Sedan     Europe    27030     3090       182     3533.24    small
+            38    Make C    R878 4dr       Sedan     Europe    28815     3010       176     3533.24    small
+            39    Make C    T236 4dr       Sedan     Europe    24665     3745       176     3533.24    big
+            40    Make C    T666 4dr       Sedan     Europe    30275     3475       191     3533.24    small
+            41    Make C    V717 2dr       Sports    Europe    41775     3530       177     3533.24    small
+            42    Make C    V913 SUV       SUV       Europe    44690     4765       177     3533.24    big
+            43    Make D    C703 4dr       Sedan     USA       22175     3615       173     3480.10    big
+            44    Make D    E518 Wagon     Wagon     USA       24975     3370       181     3480.10    small
+            45    Make D    E754 2dr       Sports    USA       49675     3590       171     3480.10    big
+            46    Make D    E950 SUV       SUV       USA       36590     4550       197     3480.10    big
+            47    Make D    G101 4dr       Sedan     USA       19810     3190       192     3480.10    small
+            48    Make D    G531 4dr       Sedan     USA       31200     3535       182     3480.10    big
+            49    Make D    M789 4dr       Sedan     USA       27050     3650       194     3480.10    big
+            50    Make D    M829 4dr       Sedan     USA       28835     3110       175     3480.10    small
+            51    Make D    R136 SUV       SUV       USA       27470     4815       179     3480.10    big
+            52    Make D    S617 4dr       Sedan     USA       30295     3575       190     3480.10    big
+            53    Make D    T432 Wagon     Wagon     USA       24095     3455       187     3480.10    small
+            54    Make D    T668 2dr       Sports    USA       54795     3795       188     3480.10    big
+            55    Make D    V875 4dr       Sedan     USA       31930     3225       176     3480.10    small
+            56    Make D    V915 4dr       Sedan     USA       27930     3150       184     3480.10    small
+            57    Make E    A654 4dr       Sedan     USA       22195     3715       184     3480.10    big
+            58    Make E    C469 Wagon     Wagon     USA       22000     3075       181     3480.10    small
+            59    Make E    E482 4dr       Sedan     USA       25440     3640       181     3480.10    big
+            60    Make E    E912 4dr       Sedan     USA       23830     3365       184     3480.10    small
+            61    Make E    E952 4dr       Sedan     USA       19830     3290       178     3480.10    small
+            62    Make E    G259 SUV       SUV       USA       29465     4865       182     3480.10    big
+            63    Make E    K740 4dr       Sedan     USA       27075     3750       193     3480.10    big
+            64    Make E    M791 2dr       Sports    USA       44795     3650       179     3480.10    big
+            65    Make E    M987 SUV       SUV       USA       28495     4335       178     3480.10    big
+            66    Make E    R568 4dr       Sedan     USA       30320     3675       189     3480.10    big
+            67    Make E    T826 4dr       Sedan     USA       31955     3330       175     3480.10    small
+            68    Make E    T866 4dr       Sedan     USA       27955     3250       183     3480.10    small
+            69    Make E    V173 SUV       SUV       USA       38585     4600       173     3480.10    big
+            70    Make F    A248 Pickup    Truck     USA       31770     4575       221     3480.10    big
+            71    Make F    C433 4dr       Sedan     USA       25465     3120       180     3480.10    small
+            72    Make F    C863 4dr       Sedan     USA       23855     3465       195     3480.10    small
+            73    Make F    C903 4dr       Sedan     USA       19855     3390       177     3480.10    small
+            74    Make F    E210 SUV       SUV       USA       30490     4385       181     3480.10    big
+            75    Make F    E556 Pickup    Truck     USA       30485     3990       208     3480.10    big
+            76    Make F    G261 4dr       Sedan     USA       21490     3040       189     3480.10    small
+            77    Make F    K506 Wagon     Wagon     USA       25115     3830       188     3480.10    big
+            78    Make F    M519 4dr       Sedan     USA       30340     3775       189     3480.10    big
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    11
+
+------------------------------------------------ Region of origin=Asia -------------------------------------------------
+
+                                                  The MEANS Procedure
+
+                                      Analysis Variable : Weight Weight in pounds
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           18         3462.50     568.1296714         2735.00         5260.00
+                           ------------------------------------------------------------------
+
+
+----------------------------------------------- Region of origin=Europe ------------------------------------------------
+
+                                      Analysis Variable : Weight Weight in pounds
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           34         3533.24     629.0467564         2740.00         5245.00
+                           ------------------------------------------------------------------
+
+
+------------------------------------------------- Region of origin=USA -------------------------------------------------
+
+                                      Analysis Variable : Weight Weight in pounds
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           48         3480.10     573.0958198         2755.00         4865.00
+                           ------------------------------------------------------------------
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    12
+
+         Origin     Make     Model          Type       MSRP    Weight    Length    _TYPE_    _FREQ_        avg
+
+         Asia      Make A    A334 4dr       Sedan     24620     3545       178        0        18      3462.50
+                   Make A    A764 4dr       Sedan     23010     3275       193        0        18      3462.50
+                   Make A    A804 4dr       Sedan     32010     2735       174        0        18      3462.50
+                   Make A    E162 4dr       Sedan     20645     3470       174        0        18      3462.50
+                   Make A    E592 4dr       Sedan     26255     3195       190        0        18      3462.50
+                   Make A    G643 2dr       Sports    48970     3410       175        0        18      3462.50
+                   Make A    G839 SUV       SUV       41670     5260       175        0        18      3462.50
+                   Make A    K420 4dr       Sedan     29500     3585       186        0        18      3462.50
+                   Make A    K890 4dr       Sedan     23890     2770       183        0        18      3462.50
+                   Make A    M471 2dr       Sports    49000     3835       184        0        18      3462.50
+                   Make A    R248 4dr       Sedan     25525     3505       195        0        18      3462.50
+                   Make A    R678 4dr       Sedan     31135     3235       198        0        18      3462.50
+                   Make A    R718 4dr       Sedan     27135     3780       180        0        18      3462.50
+                   Make A    S925 SUV       SUV       32550     3930       196        0        18      3462.50
+                   Make A    T506 4dr       Sedan     21375     3160       181        0        18      3462.50
+                   Make A    T976 4dr       Sedan     28770     2810       192        0        18      3462.50
+                   Make A    V321 Wagon     Wagon     25180     3210       177        0        18      3462.50
+                   Make A    V557 2dr       Sports    43880     3615       167        0        18      3462.50
+
+         Europe    Make B    A962 SUV       SUV       43665     5245       178        0        34      3533.24
+                   Make B    C113 4dr       Sedan     20670     3570       185        0        34      3533.24
+                   Make B    C543 4dr       Sedan     26275     3300       189        0        34      3533.24
+                   Make B    E358 Wagon     Wagon     28295     2830       185        0        34      3533.24
+                   Make B    E594 2dr       Sports    38995     3675       187        0        34      3533.24
+                   Make B    G371 4dr       Sedan     29520     3685       197        0        34      3533.24
+                   Make B    G801 4dr       Sedan     22130     2950       175        0        34      3533.24
+                   Make B    G841 4dr       Sedan     23910     2875       182        0        34      3533.24
+                   Make B    M199 4dr       Sedan     25550     3610       194        0        34      3533.24
+                   Make B    M629 4dr       Sedan     31155     3335       197        0        34      3533.24
+                   Make B    R680 2dr       Sports    56875     3470       169        0        34      3533.24
+                   Make B    R876 SUV       SUV       34790     4985       195        0        34      3533.24
+                   Make B    S457 4dr       Sedan     21400     3260       180        0        34      3533.24
+                   Make B    S927 4dr       Sedan     28790     2910       191        0        34      3533.24
+                   Make B    V285 4dr       Sedan     24640     3645       177        0        34      3533.24
+                   Make B    V715 4dr       Sedan     23035     3375       192        0        34      3533.24
+                   Make B    V755 4dr       Sedan     32035     2835       174        0        34      3533.24
+                   Make C    A494 4dr       Sedan     26300     3400       188        0        34      3533.24
+                   Make C    A964 4dr       Sedan     20690     3050       185        0        34      3533.24
+                   Make C    E322 4dr       Sedan     29545     3785       197        0        34      3533.24
+                   Make C    E752 4dr       Sedan     22150     3515       174        0        34      3533.24
+                   Make C    E792 4dr       Sedan     23935     2975       181        0        34      3533.24
+                   Make C    G999 SUV       SUV       35570     5030       197        0        34      3533.24
+                   Make C    K150 4dr       Sedan     19785     3710       193        0        34      3533.24
+                   Make C    K580 4dr       Sedan     31180     3435       182        0        34      3533.24
+                   Make C    M395 Wagon     Wagon     26195     3585       179        0        34      3533.24
+                   Make C    M631 2dr       Sports    46895     3735       168        0        34      3533.24
+                   Make C    R408 4dr       Sedan     21420     2740       179        0        34      3533.24
+                   Make C    R838 4dr       Sedan     27030     3090       182        0        34      3533.24
+                   Make C    R878 4dr       Sedan     28815     3010       176        0        34      3533.24
+                   Make C    T236 4dr       Sedan     24665     3745       176        0        34      3533.24
+                   Make C    T666 4dr       Sedan     30275     3475       191        0        34      3533.24
+                   Make C    V717 2dr       Sports    41775     3530       177        0        34      3533.24
+                   Make C    V913 SUV       SUV       44690     4765       177        0        34      3533.24
+
+         USA       Make D    C273 4dr       Sedan     29565     2800       196        0        48      3480.10
+                   Make D    C703 4dr       Sedan     22175     3615       173        0        48      3480.10
+                   Make D    E518 Wagon     Wagon     24975     3370       181        0        48      3480.10
+                   Make D    E754 2dr       Sports    49675     3590       171        0        48      3480.10
+                   Make D    E950 SUV       SUV       36590     4550       197        0        48      3480.10
+                   Make D    G101 4dr       Sedan     19810     3190       192        0        48      3480.10
+                   Make D    G531 4dr       Sedan     31200     3535       182        0        48      3480.10
+                   Make D    M359 4dr       Sedan     21445     2840       178        0        48      3480.10
+                   Make D    M789 4dr       Sedan     27050     3650       194        0        48      3480.10
+                   Make D    M829 4dr       Sedan     28835     3110       175        0        48      3480.10
+                   Make D    R136 SUV       SUV       27470     4815       179        0        48      3480.10
+                   Make D    S187 4dr       Sedan     24690     2765       187        0        48      3480.10
+                   Make D    S617 4dr       Sedan     30295     3575       190        0        48      3480.10
+                   Make D    T432 Wagon     Wagon     24095     3455       187        0        48      3480.10
+                   Make D    T668 2dr       Sports    54795     3795       188        0        48      3480.10
+                   Make D    V445 4dr       Sedan     26325     2880       173        0        48      3480.10
+                   Make D    V875 4dr       Sedan     31930     3225       176        0        48      3480.10
+                   Make D    V915 4dr       Sedan     27930     3150       184        0        48      3480.10
+                   Make E    A224 4dr       Sedan     29590     2905       195        0        48      3480.10
+                   Make E    A654 4dr       Sedan     22195     3715       184        0        48      3480.10
+                   Make E    C469 Wagon     Wagon     22000     3075       181        0        48      3480.10
+                   Make E    C705 2dr       Sports    39700     2755       170        0        48      3480.10
+                   Make E    E482 4dr       Sedan     25440     3640       181        0        48      3480.10
+                   Make E    E912 4dr       Sedan     23830     3365       184        0        48      3480.10
+                   Make E    E952 4dr       Sedan     19830     3290       178        0        48      3480.10
+                   Make E    G259 SUV       SUV       29465     4865       182        0        48      3480.10
+                   Make E    K310 4dr       Sedan     21465     2940       177        0        48      3480.10
+                   Make E    K740 4dr       Sedan     27075     3750       193        0        48      3480.10
+                   Make E    M555 Wagon     Wagon     22875     2990       189        0        48      3480.10
+                   Make E    M791 2dr       Sports    44795     3650       179        0        48      3480.10
+                   Make E    M987 SUV       SUV       28495     4335       178        0        48      3480.10
+                   Make E    R138 4dr       Sedan     24710     2865       186        0        48      3480.10
+                   Make E    R568 4dr       Sedan     30320     3675       189        0        48      3480.10
+                   Make E    T396 4dr       Sedan     26345     2980       198        0        48      3480.10
+                   Make E    T826 4dr       Sedan     31955     3330       175        0        48      3480.10
+                   Make E    T866 4dr       Sedan     27955     3250       183        0        48      3480.10
+                   Make E    V173 SUV       SUV       38585     4600       173        0        48      3480.10
+                   Make F    A248 Pickup    Truck     31770     4575       221        0        48      3480.10
+                   Make F    C433 4dr       Sedan     25465     3120       180        0        48      3480.10
+                   Make F    C863 4dr       Sedan     23855     3465       195        0        48      3480.10
+                   Make F    C903 4dr       Sedan     19855     3390       177        0        48      3480.10
+                   Make F    E210 SUV       SUV       30490     4385       181        0        48      3480.10
+                   Make F    E556 Pickup    Truck     30485     3990       208        0        48      3480.10
+                   Make F    G261 4dr       Sedan     21490     3040       189        0        48      3480.10
+                   Make F    G691 4dr       Sedan     27100     2770       192        0        48      3480.10
+                   Make F    K506 Wagon     Wagon     25115     3830       188        0        48      3480.10
+                   Make F    K742 2dr       Sports    34815     2820       178        0        48      3480.10
+                   Make F    M519 4dr       Sedan     30340     3775       189        0        48      3480.10
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    13
+
+                                                  The MEANS Procedure
+
+                                      Analysis Variable : Weight Weight in pounds
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                          -------------------------------------------------------------------
+                          100         3495.00     586.5599076         2735.00         5260.00
+                          -------------------------------------------------------------------
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    14
+
+                              avg_
+  Obs    _TYPE_    _FREQ_    weight     Make     Model          Type      Origin     MSRP    Weight    Length    flag
+
+    1       0        100      3495     Make A    A334 4dr       Sedan     Asia      24620     3545       178     more
+    2       0        100      3495     Make A    A764 4dr       Sedan     Asia      23010     3275       193     less
+    3       0        100      3495     Make A    A804 4dr       Sedan     Asia      32010     2735       174     less
+    4       0        100      3495     Make A    E162 4dr       Sedan     Asia      20645     3470       174     less
+    5       0        100      3495     Make A    E592 4dr       Sedan     Asia      26255     3195       190     less
+    6       0        100      3495     Make A    G643 2dr       Sports    Asia      48970     3410       175     less
+    7       0        100      3495     Make A    G839 SUV       SUV       Asia      41670     5260       175     more
+    8       0        100      3495     Make A    K420 4dr       Sedan     Asia      29500     3585       186     more
+    9       0        100      3495     Make A    K890 4dr       Sedan     Asia      23890     2770       183     less
+   10       0        100      3495     Make A    M471 2dr       Sports    Asia      49000     3835       184     more
+   11       0        100      3495     Make A    R248 4dr       Sedan     Asia      25525     3505       195     more
+   12       0        100      3495     Make A    R678 4dr       Sedan     Asia      31135     3235       198     less
+   13       0        100      3495     Make A    R718 4dr       Sedan     Asia      27135     3780       180     more
+   14       0        100      3495     Make A    S925 SUV       SUV       Asia      32550     3930       196     more
+   15       0        100      3495     Make A    T506 4dr       Sedan     Asia      21375     3160       181     less
+   16       0        100      3495     Make A    T976 4dr       Sedan     Asia      28770     2810       192     less
+   17       0        100      3495     Make A    V321 Wagon     Wagon     Asia      25180     3210       177     less
+   18       0        100      3495     Make A    V557 2dr       Sports    Asia      43880     3615       167     more
+   19       0        100      3495     Make B    A962 SUV       SUV       Europe    43665     5245       178     more
+   20       0        100      3495     Make B    C113 4dr       Sedan     Europe    20670     3570       185     more
+   21       0        100      3495     Make B    C543 4dr       Sedan     Europe    26275     3300       189     less
+   22       0        100      3495     Make B    E358 Wagon     Wagon     Europe    28295     2830       185     less
+   23       0        100      3495     Make B    E594 2dr       Sports    Europe    38995     3675       187     more
+   24       0        100      3495     Make B    G371 4dr       Sedan     Europe    29520     3685       197     more
+   25       0        100      3495     Make B    G801 4dr       Sedan     Europe    22130     2950       175     less
+   26       0        100      3495     Make B    G841 4dr       Sedan     Europe    23910     2875       182     less
+   27       0        100      3495     Make B    M199 4dr       Sedan     Europe    25550     3610       194     more
+   28       0        100      3495     Make B    M629 4dr       Sedan     Europe    31155     3335       197     less
+   29       0        100      3495     Make B    R680 2dr       Sports    Europe    56875     3470       169     less
+   30       0        100      3495     Make B    R876 SUV       SUV       Europe    34790     4985       195     more
+   31       0        100      3495     Make B    S457 4dr       Sedan     Europe    21400     3260       180     less
+   32       0        100      3495     Make B    S927 4dr       Sedan     Europe    28790     2910       191     less
+   33       0        100      3495     Make B    V285 4dr       Sedan     Europe    24640     3645       177     more
+   34       0        100      3495     Make B    V715 4dr       Sedan     Europe    23035     3375       192     less
+   35       0        100      3495     Make B    V755 4dr       Sedan     Europe    32035     2835       174     less
+   36       0        100      3495     Make C    A494 4dr       Sedan     Europe    26300     3400       188     less
+   37       0        100      3495     Make C    A964 4dr       Sedan     Europe    20690     3050       185     less
+   38       0        100      3495     Make C    E322 4dr       Sedan     Europe    29545     3785       197     more
+   39       0        100      3495     Make C    E752 4dr       Sedan     Europe    22150     3515       174     more
+   40       0        100      3495     Make C    E792 4dr       Sedan     Europe    23935     2975       181     less
+   41       0        100      3495     Make C    G999 SUV       SUV       Europe    35570     5030       197     more
+   42       0        100      3495     Make C    K150 4dr       Sedan     Europe    19785     3710       193     more
+   43       0        100      3495     Make C    K580 4dr       Sedan     Europe    31180     3435       182     less
+   44       0        100      3495     Make C    M395 Wagon     Wagon     Europe    26195     3585       179     more
+   45       0        100      3495     Make C    M631 2dr       Sports    Europe    46895     3735       168     more
+   46       0        100      3495     Make C    R408 4dr       Sedan     Europe    21420     2740       179     less
+   47       0        100      3495     Make C    R838 4dr       Sedan     Europe    27030     3090       182     less
+   48       0        100      3495     Make C    R878 4dr       Sedan     Europe    28815     3010       176     less
+   49       0        100      3495     Make C    T236 4dr       Sedan     Europe    24665     3745       176     more
+   50       0        100      3495     Make C    T666 4dr       Sedan     Europe    30275     3475       191     less
+   51       0        100      3495     Make C    V717 2dr       Sports    Europe    41775     3530       177     more
+   52       0        100      3495     Make C    V913 SUV       SUV       Europe    44690     4765       177     more
+   53       0        100      3495     Make D    C273 4dr       Sedan     USA       29565     2800       196     less
+   54       0        100      3495     Make D    C703 4dr       Sedan     USA       22175     3615       173     more
+   55       0        100      3495     Make D    E518 Wagon     Wagon     USA       24975     3370       181     less
+   56       0        100      3495     Make D    E754 2dr       Sports    USA       49675     3590       171     more
+   57       0        100      3495     Make D    E950 SUV       SUV       USA       36590     4550       197     more
+   58       0        100      3495     Make D    G101 4dr       Sedan     USA       19810     3190       192     less
+   59       0        100      3495     Make D    G531 4dr       Sedan     USA       31200     3535       182     more
+   60       0        100      3495     Make D    M359 4dr       Sedan     USA       21445     2840       178     less
+   61       0        100      3495     Make D    M789 4dr       Sedan     USA       27050     3650       194     more
+   62       0        100      3495     Make D    M829 4dr       Sedan     USA       28835     3110       175     less
+   63       0        100      3495     Make D    R136 SUV       SUV       USA       27470     4815       179     more
+   64       0        100      3495     Make D    S187 4dr       Sedan     USA       24690     2765       187     less
+   65       0        100      3495     Make D    S617 4dr       Sedan     USA       30295     3575       190     more
+   66       0        100      3495     Make D    T432 Wagon     Wagon     USA       24095     3455       187     less
+   67       0        100      3495     Make D    T668 2dr       Sports    USA       54795     3795       188     more
+   68       0        100      3495     Make D    V445 4dr       Sedan     USA       26325     2880       173     less
+   69       0        100      3495     Make D    V875 4dr       Sedan     USA       31930     3225       176     less
+   70       0        100      3495     Make D    V915 4dr       Sedan     USA       27930     3150       184     less
+   71       0        100      3495     Make E    A224 4dr       Sedan     USA       29590     2905       195     less
+   72       0        100      3495     Make E    A654 4dr       Sedan     USA       22195     3715       184     more
+   73       0        100      3495     Make E    C469 Wagon     Wagon     USA       22000     3075       181     less
+   74       0        100      3495     Make E    C705 2dr       Sports    USA       39700     2755       170     less
+   75       0        100      3495     Make E    E482 4dr       Sedan     USA       25440     3640       181     more
+   76       0        100      3495     Make E    E912 4dr       Sedan     USA       23830     3365       184     less
+   77       0        100      3495     Make E    E952 4dr       Sedan     USA       19830     3290       178     less
+   78       0        100      3495     Make E    G259 SUV       SUV       USA       29465     4865       182     more
+   79       0        100      3495     Make E    K310 4dr       Sedan     USA       21465     2940       177     less
+   80       0        100      3495     Make E    K740 4dr       Sedan     USA       27075     3750       193     more
+   81       0        100      3495     Make E    M555 Wagon     Wagon     USA       22875     2990       189     less
+   82       0        100      3495     Make E    M791 2dr       Sports    USA       44795     3650       179     more
+   83       0        100      3495     Make E    M987 SUV       SUV       USA       28495     4335       178     more
+   84       0        100      3495     Make E    R138 4dr       Sedan     USA       24710     2865       186     less
+   85       0        100      3495     Make E    R568 4dr       Sedan     USA       30320     3675       189     more
+   86       0        100      3495     Make E    T396 4dr       Sedan     USA       26345     2980       198     less
+   87       0        100      3495     Make E    T826 4dr       Sedan     USA       31955     3330       175     less
+   88       0        100      3495     Make E    T866 4dr       Sedan     USA       27955     3250       183     less
+   89       0        100      3495     Make E    V173 SUV       SUV       USA       38585     4600       173     more
+   90       0        100      3495     Make F    A248 Pickup    Truck     USA       31770     4575       221     more
+   91       0        100      3495     Make F    C433 4dr       Sedan     USA       25465     3120       180     less
+   92       0        100      3495     Make F    C863 4dr       Sedan     USA       23855     3465       195     less
+   93       0        100      3495     Make F    C903 4dr       Sedan     USA       19855     3390       177     less
+   94       0        100      3495     Make F    E210 SUV       SUV       USA       30490     4385       181     more
+   95       0        100      3495     Make F    E556 Pickup    Truck     USA       30485     3990       208     more
+   96       0        100      3495     Make F    G261 4dr       Sedan     USA       21490     3040       189     less
+   97       0        100      3495     Make F    G691 4dr       Sedan     USA       27100     2770       192     less
+   98       0        100      3495     Make F    K506 Wagon     Wagon     USA       25115     3830       188     more
+   99       0        100      3495     Make F    K742 2dr       Sports    USA       34815     2820       178     less
+  100       0        100      3495     Make F    M519 4dr       Sedan     USA       30340     3775       189     more
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    15
+
+                                           Obs    Origin    Weight    Length
+
+                                             1    Asia       3545       178
+                                             2    Asia       3275       193
+                                             3    Asia       2735       174
+                                             4    Asia       3470       174
+                                             5    Asia       3195       190
+                                             6    Asia       3410       175
+                                             7    Asia       5260       175
+                                             8    Asia       3585       186
+                                             9    Asia       2770       183
+                                            10    Asia       3835       184
+                                            11    Asia       3505       195
+                                            12    Asia       3235       198
+                                            13    Asia       3780       180
+                                            14    Asia       3930       196
+                                            15    Asia       3160       181
+                                            16    Asia       2810       192
+                                            17    Asia       3210       177
+                                            18    Asia       3615       167
+                                            19    Europe     5245       178
+                                            20    Europe     3570       185
+                                            21    Europe     3300       189
+                                            22    Europe     2830       185
+                                            23    Europe     3675       187
+                                            24    Europe     3685       197
+                                            25    Europe     2950       175
+                                            26    Europe     2875       182
+                                            27    Europe     3610       194
+                                            28    Europe     3335       197
+                                            29    Europe     3470       169
+                                            30    Europe     4985       195
+                                            31    Europe     3260       180
+                                            32    Europe     2910       191
+                                            33    Europe     3645       177
+                                            34    Europe     3375       192
+                                            35    Europe     2835       174
+                                            36    Europe     3400       188
+                                            37    Europe     3050       185
+                                            38    Europe     3785       197
+                                            39    Europe     3515       174
+                                            40    Europe     2975       181
+                                            41    Europe     5030       197
+                                            42    Europe     3710       193
+                                            43    Europe     3435       182
+                                            44    Europe     3585       179
+                                            45    Europe     3735       168
+                                            46    Europe     2740       179
+                                            47    Europe     3090       182
+                                            48    Europe     3010       176
+                                            49    Europe     3745       176
+                                            50    Europe     3475       191
+                                            51    Europe     3530       177
+                                            52    Europe     4765       177
+                                            53    USA        2800       196
+                                            54    USA        3615       173
+                                            55    USA        3370       181
+                                            56    USA        3590       171
+                                            57    USA        4550       197
+                                            58    USA        3190       192
+                                            59    USA        3535       182
+                                            60    USA        2840       178
+                                            61    USA        3650       194
+                                            62    USA        3110       175
+                                            63    USA        4815       179
+                                            64    USA        2765       187
+                                            65    USA        3575       190
+                                            66    USA        3455       187
+                                            67    USA        3795       188
+                                            68    USA        2880       173
+                                            69    USA        3225       176
+                                            70    USA        3150       184
+                                            71    USA        2905       195
+                                            72    USA        3715       184
+                                            73    USA        3075       181
+                                            74    USA        2755       170
+                                            75    USA        3640       181
+                                            76    USA        3365       184
+                                            77    USA        3290       178
+                                            78    USA        4865       182
+                                            79    USA        2940       177
+                                            80    USA        3750       193
+                                            81    USA        2990       189
+                                            82    USA        3650       179
+                                            83    USA        4335       178
+                                            84    USA        2865       186
+                                            85    USA        3675       189
+                                            86    USA        2980       198
+                                            87    USA        3330       175
+                                            88    USA        3250       183
+                                            89    USA        4600       173
+                                            90    USA        4575       221
+                                            91    USA        3120       180
+                                            92    USA        3465       195
+                                            93    USA        3390       177
+                                            94    USA        4385       181
+                                            95    USA        3990       208
+                                            96    USA        3040       189
+                                            97    USA        2770       192
+                                            98    USA        3830       188
+                                            99    USA        2820       178
+                                           100    USA        3775       189
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    16
+
+                                           Obs    Origin    Weight    Length
+
+                                            1     Asia       3545       178
+                                            2     Europe     5245       178
+                                            3     USA        2800       196
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    17
+
+                                           Obs    Origin    Weight    Length
+
+                                            1     Asia       3615       167
+                                            2     Europe     4765       177
+                                            3     USA        3775       189
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    18
+
+                                           Obs    Origin    Weight    Length
+
+                                            1     Asia       5260       175
+                                            2     Europe     5245       178
+                                            3     USA        4865       182
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    19
+
+Region      Weight    Length
+of              in        in
+origin      pounds    inches
+----------------------------
+Asia          5260       175
+Europe        5245       178
+USA           4865       182
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    20
+
+                                           Obs    Origin    Weight    Length
+
+                                            1     Asia       5260       175
+                                            2     Europe     5245       178
+                                            3     USA        4865       182
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    21
+
+                     Obs     Make     Model          Type      Origin     MSRP    Weight    Length
+
+                       1    Make A    A334 4dr       Sedan     Asia      24620     3545       178
+                       2    Make A    A764 4dr       Sedan     Asia      23010     3275       193
+                       3    Make A    A804 4dr       Sedan     Asia      32010     2735       174
+                       4    Make A    E162 4dr       Sedan     Asia      20645     3470       174
+                       5    Make A    E592 4dr       Sedan     Asia      26255     3195       190
+                       6    Make A    G643 2dr       Sports    Asia      48970     3410       175
+                       7    Make A    G839 SUV       SUV       Asia      41670     5260       175
+                       8    Make A    K420 4dr       Sedan     Asia      29500     3585       186
+                       9    Make A    K890 4dr       Sedan     Asia      23890     2770       183
+                      10    Make A    M471 2dr       Sports    Asia      49000     3835       184
+                      11    Make A    R248 4dr       Sedan     Asia      25525     3505       195
+                      12    Make A    R678 4dr       Sedan     Asia      31135     3235       198
+                      13    Make A    R718 4dr       Sedan     Asia      27135     3780       180
+                      14    Make A    S925 SUV       SUV       Asia      32550     3930       196
+                      15    Make A    T506 4dr       Sedan     Asia      21375     3160       181
+                      16    Make A    T976 4dr       Sedan     Asia      28770     2810       192
+                      17    Make A    V321 Wagon     Wagon     Asia      25180     3210       177
+                      18    Make A    V557 2dr       Sports    Asia      43880     3615       167
+                      19    Make B    A962 SUV       SUV       Europe    43665     5245       178
+                      20    Make B    C113 4dr       Sedan     Europe    20670     3570       185
+                      21    Make B    C543 4dr       Sedan     Europe    26275     3300       189
+                      22    Make B    E358 Wagon     Wagon     Europe    28295     2830       185
+                      23    Make B    E594 2dr       Sports    Europe    38995     3675       187
+                      24    Make B    G371 4dr       Sedan     Europe    29520     3685       197
+                      25    Make B    G801 4dr       Sedan     Europe    22130     2950       175
+                      26    Make B    G841 4dr       Sedan     Europe    23910     2875       182
+                      27    Make B    M199 4dr       Sedan     Europe    25550     3610       194
+                      28    Make B    M629 4dr       Sedan     Europe    31155     3335       197
+                      29    Make B    R680 2dr       Sports    Europe    56875     3470       169
+                      30    Make B    R876 SUV       SUV       Europe    34790     4985       195
+                      31    Make B    S457 4dr       Sedan     Europe    21400     3260       180
+                      32    Make B    S927 4dr       Sedan     Europe    28790     2910       191
+                      33    Make B    V285 4dr       Sedan     Europe    24640     3645       177
+                      34    Make B    V715 4dr       Sedan     Europe    23035     3375       192
+                      35    Make B    V755 4dr       Sedan     Europe    32035     2835       174
+                      36    Make C    A494 4dr       Sedan     Europe    26300     3400       188
+                      37    Make C    A964 4dr       Sedan     Europe    20690     3050       185
+                      38    Make C    E322 4dr       Sedan     Europe    29545     3785       197
+                      39    Make C    E752 4dr       Sedan     Europe    22150     3515       174
+                      40    Make C    E792 4dr       Sedan     Europe    23935     2975       181
+                      41    Make C    G999 SUV       SUV       Europe    35570     5030       197
+                      42    Make C    K150 4dr       Sedan     Europe    19785     3710       193
+                      43    Make C    K580 4dr       Sedan     Europe    31180     3435       182
+                      44    Make C    M395 Wagon     Wagon     Europe    26195     3585       179
+                      45    Make C    M631 2dr       Sports    Europe    46895     3735       168
+                      46    Make C    R408 4dr       Sedan     Europe    21420     2740       179
+                      47    Make C    R838 4dr       Sedan     Europe    27030     3090       182
+                      48    Make C    R878 4dr       Sedan     Europe    28815     3010       176
+                      49    Make C    T236 4dr       Sedan     Europe    24665     3745       176
+                      50    Make C    T666 4dr       Sedan     Europe    30275     3475       191
+                      51    Make C    V717 2dr       Sports    Europe    41775     3530       177
+                      52    Make C    V913 SUV       SUV       Europe    44690     4765       177
+                      53    Make D    C273 4dr       Sedan     USA       29565     2800       196
+                      54    Make D    C703 4dr       Sedan     USA       22175     3615       173
+                      55    Make D    E518 Wagon     Wagon     USA       24975     3370       181
+                      56    Make D    E754 2dr       Sports    USA       49675     3590       171
+                      57    Make D    E950 SUV       SUV       USA       36590     4550       197
+                      58    Make D    G101 4dr       Sedan     USA       19810     3190       192
+                      59    Make D    G531 4dr       Sedan     USA       31200     3535       182
+                      60    Make D    M359 4dr       Sedan     USA       21445     2840       178
+                      61    Make D    M789 4dr       Sedan     USA       27050     3650       194
+                      62    Make D    M829 4dr       Sedan     USA       28835     3110       175
+                      63    Make D    R136 SUV       SUV       USA       27470     4815       179
+                      64    Make D    S187 4dr       Sedan     USA       24690     2765       187
+                      65    Make D    S617 4dr       Sedan     USA       30295     3575       190
+                      66    Make D    T432 Wagon     Wagon     USA       24095     3455       187
+                      67    Make D    T668 2dr       Sports    USA       54795     3795       188
+                      68    Make D    V445 4dr       Sedan     USA       26325     2880       173
+                      69    Make D    V875 4dr       Sedan     USA       31930     3225       176
+                      70    Make D    V915 4dr       Sedan     USA       27930     3150       184
+                      71    Make E    A224 4dr       Sedan     USA       29590     2905       195
+                      72    Make E    A654 4dr       Sedan     USA       22195     3715       184
+                      73    Make E    C469 Wagon     Wagon     USA       22000     3075       181
+                      74    Make E    C705 2dr       Sports    USA       39700     2755       170
+                      75    Make E    E482 4dr       Sedan     USA       25440     3640       181
+                      76    Make E    E912 4dr       Sedan     USA       23830     3365       184
+                      77    Make E    E952 4dr       Sedan     USA       19830     3290       178
+                      78    Make E    G259 SUV       SUV       USA       29465     4865       182
+                      79    Make E    K310 4dr       Sedan     USA       21465     2940       177
+                      80    Make E    K740 4dr       Sedan     USA       27075     3750       193
+                      81    Make E    M555 Wagon     Wagon     USA       22875     2990       189
+                      82    Make E    M791 2dr       Sports    USA       44795     3650       179
+                      83    Make E    M987 SUV       SUV       USA       28495     4335       178
+                      84    Make E    R138 4dr       Sedan     USA       24710     2865       186
+                      85    Make E    R568 4dr       Sedan     USA       30320     3675       189
+                      86    Make E    T396 4dr       Sedan     USA       26345     2980       198
+                      87    Make E    T826 4dr       Sedan     USA       31955     3330       175
+                      88    Make E    T866 4dr       Sedan     USA       27955     3250       183
+                      89    Make E    V173 SUV       SUV       USA       38585     4600       173
+                      90    Make F    A248 Pickup    Truck     USA       31770     4575       221
+                      91    Make F    C433 4dr       Sedan     USA       25465     3120       180
+                      92    Make F    C863 4dr       Sedan     USA       23855     3465       195
+                      93    Make F    C903 4dr       Sedan     USA       19855     3390       177
+                      94    Make F    E210 SUV       SUV       USA       30490     4385       181
+                      95    Make F    E556 Pickup    Truck     USA       30485     3990       208
+                      96    Make F    G261 4dr       Sedan     USA       21490     3040       189
+                      97    Make F    G691 4dr       Sedan     USA       27100     2770       192
+                      98    Make F    K506 Wagon     Wagon     USA       25115     3830       188
+                      99    Make F    K742 2dr       Sports    USA       34815     2820       178
+                     100    Make F    M519 4dr       Sedan     USA       30340     3775       189
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    22
+
+              Region
+              of
+Manufacturer  origin    sizeOfcar
+---------------------------------
+Make A        Asia      heavy
+Make A        Asia      medium
+Make A        Asia      medium
+Make A        Asia      medium
+Make A        Asia      medium
+Make A        Asia      medium
+Make A        Asia      heavy
+Make A        Asia      heavy
+Make A        Asia      medium
+Make A        Asia      heavy
+Make A        Asia      heavy
+Make A        Asia      medium
+Make A        Asia      heavy
+Make A        Asia      heavy
+Make A        Asia      medium
+Make A        Asia      medium
+Make A        Asia      medium
+Make A        Asia      heavy
+Make B        Europe    heavy
+Make B        Europe    heavy
+Make B        Europe    medium
+Make B        Europe    medium
+Make B        Europe    heavy
+Make B        Europe    heavy
+Make B        Europe    medium
+Make B        Europe    medium
+Make B        Europe    heavy
+Make B        Europe    medium
+Make B        Europe    medium
+Make B        Europe    heavy
+Make B        Europe    medium
+Make B        Europe    medium
+Make B        Europe    heavy
+Make B        Europe    medium
+Make B        Europe    medium
+Make C        Europe    medium
+Make C        Europe    medium
+Make C        Europe    heavy
+Make C        Europe    heavy
+Make C        Europe    medium
+Make C        Europe    heavy
+Make C        Europe    heavy
+Make C        Europe    medium
+Make C        Europe    heavy
+Make C        Europe    heavy
+Make C        Europe    medium
+Make C        Europe    medium
+Make C        Europe    medium
+Make C        Europe    heavy
+Make C        Europe    medium
+Make C        Europe    heavy
+Make C        Europe    heavy
+Make D        USA       medium
+Make D        USA       heavy
+Make D        USA       medium
+Make D        USA       heavy
+Make D        USA       heavy
+Make D        USA       medium
+Make D        USA       heavy
+Make D        USA       medium
+Make D        USA       heavy
+Make D        USA       medium
+Make D        USA       heavy
+Make D        USA       medium
+Make D        USA       heavy
+Make D        USA       medium
+Make D        USA       heavy
+Make D        USA       medium
+Make D        USA       medium
+Make D        USA       medium
+Make E        USA       medium
+Make E        USA       heavy
+Make E        USA       medium
+Make E        USA       medium
+Make E        USA       heavy
+Make E        USA       medium
+Make E        USA       medium
+Make E        USA       heavy
+Make E        USA       medium
+Make E        USA       heavy
+Make E        USA       medium
+Make E        USA       heavy
+Make E        USA       heavy
+Make E        USA       medium
+Make E        USA       heavy
+Make E        USA       medium
+Make E        USA       medium
+Make E        USA       medium
+Make E        USA       heavy
+Make F        USA       heavy
+Make F        USA       medium
+Make F        USA       medium
+Make F        USA       medium
+Make F        USA       heavy
+Make F        USA       heavy
+Make F        USA       medium
+Make F        USA       medium
+Make F        USA       heavy
+Make F        USA       medium
+Make F        USA       heavy
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    23
+
+              Region
+              of
+Manufacturer  origin       ratio       new
+------------------------------------------
+Make A        Asia      19.91573  490325.3
+Make A        Asia      16.96891  390454.7
+Make A        Asia      15.71839  503145.7
+Make A        Asia      19.94253  411713.5
+Make A        Asia      16.81579  441498.6
+Make A        Asia      19.48571  954215.4
+Make A        Asia      30.05714   1252481
+Make A        Asia      19.27419  568588.7
+Make A        Asia      15.13661  361613.7
+Make A        Asia      20.84239   1021277
+Make A        Asia      17.97436  458795.5
+Make A        Asia      16.33838  508695.6
+Make A        Asia            21    569835
+Make A        Asia      20.05102  652660.7
+Make A        Asia      17.45856  373176.8
+Make A        Asia      14.63542  421060.9
+Make A        Asia      18.13559  456654.2
+Make A        Asia      21.64671  949857.5
+Make B        Europe    29.46629   1286646
+Make B        Europe     19.2973  398875.1
+Make B        Europe    17.46032  458769.8
+Make B        Europe     15.2973    432837
+Make B        Europe    19.65241  766345.6
+Make B        Europe    18.70558  552188.8
+Make B        Europe    16.85714  373048.6
+Make B        Europe     15.7967  377699.2
+Make B        Europe    18.60825  475440.7
+Make B        Europe    16.92893  527420.9
+Make B        Europe    20.53254   1167788
+Make B        Europe     25.5641  889375.1
+Make B        Europe    18.11111  387577.8
+Make B        Europe     15.2356    438633
+Make B        Europe    20.59322  507416.9
+Make B        Europe    17.57813  404912.1
+Make B        Europe     16.2931  521949.6
+Make C        Europe    18.08511  475638.3
+Make C        Europe    16.48649  341105.4
+Make C        Europe     19.2132  567653.9
+Make C        Europe    20.20115  447455.5
+Make C        Europe    16.43646  393406.8
+Make C        Europe    25.53299  908208.6
+Make C        Europe     19.2228  380323.1
+Make C        Europe    18.87363  588479.7
+Make C        Europe    20.02793  524631.7
+Make C        Europe    22.23214   1042576
+Make C        Europe    15.30726  327881.6
+Make C        Europe    16.97802  458915.9
+Make C        Europe    17.10227    492802
+Make C        Europe    21.27841    524832
+Make C        Europe    18.19372  550814.8
+Make C        Europe     19.9435  833139.8
+Make C        Europe     26.9209   1203095
+Make D        USA       14.28571  422357.1
+Make D        USA       20.89595  463367.8
+Make D        USA       18.61878  465004.1
+Make D        USA       20.99415   1042885
+Make D        USA       23.09645    845099
+Make D        USA       16.61458  329134.9
+Make D        USA       19.42308    606000
+Make D        USA       15.95506  342156.2
+Make D        USA       18.81443  508930.4
+Make D        USA       17.77143  512439.1
+Make D        USA       26.89944  738927.7
+Make D        USA        14.7861  365068.7
+Make D        USA       18.81579  570024.3
+Make D        USA       18.47594  445177.7
+Make D        USA       20.18617   1106101
+Make D        USA        16.6474  438242.8
+Make D        USA       18.32386    585081
+Make D        USA       17.11957  478149.5
+Make E        USA       14.89744  440815.1
+Make E        USA       20.19022  448121.9
+Make E        USA       16.98895  373756.9
+Make E        USA       16.20588  643373.5
+Make E        USA        20.1105    511611
+Make E        USA       18.28804  435804.1
+Make E        USA       18.48315  366520.8
+Make E        USA       26.73077  787622.1
+Make E        USA       16.61017  356537.3
+Make E        USA       19.43005  526068.7
+Make E        USA       15.82011  361884.9
+Make E        USA       20.39106  913417.6
+Make E        USA       24.35393  693965.3
+Make E        USA       15.40323  380613.7
+Make E        USA       19.44444  589555.6
+Make E        USA       15.05051  396505.6
+Make E        USA       19.02857    608058
+Make E        USA       17.75956  496468.6
+Make E        USA        26.5896   1025960
+Make F        USA       20.70136  657682.1
+Make F        USA       17.33333  441393.3
+Make F        USA       17.76923    423885
+Make F        USA       19.15254  380273.7
+Make F        USA       24.22652  738666.6
+Make F        USA       19.18269  584784.4
+Make F        USA       16.08466  345659.3
+Make F        USA       14.42708    390974
+Make F        USA       20.37234  511651.3
+Make F        USA        15.8427  551563.5
+Make F        USA       19.97354  605997.4
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    24
+
+Vehicle
+type      max_weight  max_length
+--------------------------------
+SUV             5260         197
+Sedan           3785         198
+Sports          3835         188
+Truck           4575         221
+Wagon           3830         189
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    25
+
+Vehicle
+type
+--------
+SUV
+Truck
+Sports
+Wagon
+Sedan
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    26
+
+                                                                  max_
+                                                Obs     Make     weight
+
+                                                 1     Make A     5260
+                                                 2     Make B     5245
+                                                 3     Make C     5030
+                                                 4     Make D     4815
+                                                 5     Make E     4865
+                                                 6     Make F     4575
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    27
+
+                                                                  max_
+                                                 Obs    Type       len
+
+                                                  1     SUV        197
+                                                  2     Sedan      198
+                                                  3     Sports     188
+                                                  4     Truck      221
+                                                  5     Wagon      189
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    28
+
+                                                Obs     Make     Type
+
+                                                  1    Make A    SUV
+                                                  2    Make A    Sedan
+                                                  3    Make A    Sports
+                                                  4    Make A    Truck
+                                                  5    Make A    Wagon
+                                                  6    Make B    SUV
+                                                  7    Make B    Sedan
+                                                  8    Make B    Sports
+                                                  9    Make B    Truck
+                                                 10    Make B    Wagon
+                                                 11    Make C    SUV
+                                                 12    Make C    Sedan
+                                                 13    Make C    Sports
+                                                 14    Make C    Truck
+                                                 15    Make C    Wagon
+                                                 16    Make D    SUV
+                                                 17    Make D    Sedan
+                                                 18    Make D    Sports
+                                                 19    Make D    Truck
+                                                 20    Make D    Wagon
+                                                 21    Make E    SUV
+                                                 22    Make E    Sedan
+                                                 23    Make E    Sports
+                                                 24    Make E    Truck
+                                                 25    Make E    Wagon
+                                                 26    Make F    SUV
+                                                 27    Make F    Sedan
+                                                 28    Make F    Sports
+                                                 29    Make F    Truck
+                                                 30    Make F    Wagon
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    29
+
+                                                   The FREQ Procedure
+
+                                                     Vehicle type
+
+                                                                 Cumulative    Cumulative
+                              Type      Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              SUV             12       12.00            12        12.00
+                              Sedan           66       66.00            78        78.00
+                              Sports          12       12.00            90        90.00
+                              Truck            2        2.00            92        92.00
+                              Wagon            8        8.00           100       100.00
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    30
+
+                        Obs     Make      Model      Type    Origin     MSRP    Weight    Length
+
+                          1    Make A    G839 SUV    SUV     Asia      41670     5260       175
+                          2    Make A    S925 SUV    SUV     Asia      32550     3930       196
+                          3    Make B    A962 SUV    SUV     Europe    43665     5245       178
+                          4    Make B    R876 SUV    SUV     Europe    34790     4985       195
+                          5    Make C    G999 SUV    SUV     Europe    35570     5030       197
+                          6    Make C    V913 SUV    SUV     Europe    44690     4765       177
+                          7    Make D    E950 SUV    SUV     USA       36590     4550       197
+                          8    Make D    R136 SUV    SUV     USA       27470     4815       179
+                          9    Make E    G259 SUV    SUV     USA       29465     4865       182
+                         10    Make E    M987 SUV    SUV     USA       28495     4335       178
+                         11    Make E    V173 SUV    SUV     USA       38585     4600       173
+                         12    Make F    E210 SUV    SUV     USA       30490     4385       181
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    31
+
+                      Obs     Make        Model       Type     Origin     MSRP    Weight    Length
+
+                       1     Make F    A248 Pickup    Truck     USA      31770     4575       221
+                       2     Make F    E556 Pickup    Truck     USA      30485     3990       208
+
+
+                                                   The Jenner System            08:17 Wednesday, December 30, 2026    32
+
+                      Obs     Make     Model          Type     Origin     MSRP    Weight    Length
+
+                        1    Make A    G839 SUV       SUV      Asia      41670     5260       175
+                        2    Make A    S925 SUV       SUV      Asia      32550     3930       196
+                        3    Make B    A962 SUV       SUV      Europe    43665     5245       178
+                        4    Make B    R876 SUV       SUV      Europe    34790     4985       195
+                        5    Make C    G999 SUV       SUV      Europe    35570     5030       197
+                        6    Make C    V913 SUV       SUV      Europe    44690     4765       177
+                        7    Make D    E950 SUV       SUV      USA       36590     4550       197
+                        8    Make D    R136 SUV       SUV      USA       27470     4815       179
+                        9    Make E    G259 SUV       SUV      USA       29465     4865       182
+                       10    Make E    M987 SUV       SUV      USA       28495     4335       178
+                       11    Make E    V173 SUV       SUV      USA       38585     4600       173
+                       12    Make F    A248 Pickup    Truck    USA       31770     4575       221
+                       13    Make F    E210 SUV       SUV      USA       30490     4385       181
+                       14    Make F    E556 Pickup    Truck    USA       30485     3990       208
+

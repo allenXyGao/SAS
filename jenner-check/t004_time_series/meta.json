@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_time_series",
+  "source_file": "time series.sas",
+  "source_blob_sha": "c60b2129d7c2b59f592d81d474473d7fc893599a",
+  "source_commit": "206405c48f906aac1b01fbda8079fd880dd4e396",
+  "notes": "Script unmodified; inline data / sashelp only."
+}

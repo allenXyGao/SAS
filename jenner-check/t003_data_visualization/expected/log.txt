@@ -1,0 +1,321 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /*data visualization*/
+4
+5          * figure 1: bar chart with clustered bars ;
+6          data example;
+7          input agegroup $ flavor $ @@;
+8          cards;
+13         ;
+14         run;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.EXAMPLE has 24 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+15
+16         proc format;
+17         value $age 'A' = 'Adult' 'C' = 'Child';
+18         value $flav 'P' = 'Pear' 'C' = '80%Cacao' 'G' = 'Ginger' 'E' = 'EarlGrey';
+19         run;
+NOTE: Format $AGE has been output.
+NOTE: Format $FLAV has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+20
+21         * bar chart shows the number of respondants in each age group who chose each flavor;
+22         proc sgplot data  = example;
+23         vbar flavor / group = agegroup groupdisplay = cluster;
+24         format agegroup $age. flavor $flav.;
+25         label flavor = 'Flavor of Chocolate';
+26         title  'Favoriate Chocolate Flavors by Age';
+27         run;
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+28
+29
+30         * figure2: Histograms and Density Curves. Histograms provide us a simple way to
+31         visualize continuous data;
+32         data contest;
+33         input num_books @@;
+34         cards;
+37         ;
+38         run;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.CONTEST has 32 observations and 1 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+39         proc sgplot data = contest;
+40         histogram num_books / binwidth = 2 showbins scale = count ;
+41         density num_books;
+42         density num_books / type = kernel;
+43         title 'Reading contest';
+44         run;
+NOTE: Listing image output written to ./ods_output/sgplot1.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+      
+
+45
+46
+47
+48         * figure3: box plots: show the distribution of continuous data, it can exactly
+49         tell us the multiple quantiles of data;
+50         data bike;
+51         input age $ laps @@;
+52         cards;
+59         ;
+60         run;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.BIKE has 30 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+61
+62         proc format;
+63         value $agegroup  'A' = 'Adult' 'Y' = 'Youth' 'M' = 'Masters';
+64         run;
+NOTE: Format $AGEGROUP has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+65
+66
+67         proc sgplot data = bike;
+68         vbox laps / category = age;
+69         format age $agegroup.;
+70         title 'Results by Age group';
+71         run;
+NOTE: Listing image output written to ./ods_output/sgplot2.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+72
+73
+74
+75         * figure4: scatter plots an effective way to show the relationship between two continuous variables;
+76         * plot wingspan by length;
+77         data wings;
+78         input type $ length wingspan @@;
+79         cards;
+84         ;
+85         run;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.WINGS has 11 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+86
+87         proc format;
+88         value $birdtype 'S' = 'songbirds' 'R' = 'raptors';
+89         run;
+NOTE: Format $BIRDTYPE has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+90
+91         proc sgplot data = wings;
+92         scatter x = wingspan y = length / group = type;
+93         format type $birdtype.;
+94         title 'Comparsion of Wingspan vs. Length';
+95         run;
+NOTE: Listing image output written to ./ods_output/sgplot3.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.03 seconds
+      cpu time            0.03 seconds
+      
+
+96
+97
+98         * series plots;
+99         data example;
+100        input freq@@;
+101        year = intnx('year', '01jan1970'd, _n_-1);
+102        format year year4.;
+103        cards;
+107        ;
+108        run;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.EXAMPLE has 38 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+109        title;
+110        proc sgplot data = example;
+111        series x = year y = freq / markers;
+112        run;
+NOTE: Listing image output written to ./ods_output/sgplot4.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+      
+
+113
+114        proc gplot data = example;
+115        plot freq*year;
+116        run;
+117
+118
+119
+120        * fitted curves;
+121        proc sgplot data = example;
+NOTE: PROCEDURE GPLOT used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+122        reg x = year y = freq / nomarkers clm nolegclm;
+123        loess x = year y = freq;
+124        pbspline x = year y = freq;
+125        run;
+NOTE: Listing image output written to ./ods_output/sgplot5.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.07 seconds
+      cpu time            0.07 seconds
+      
+
+126
+127
+128        * advanced methods with controlling axes and referene lines;
+129        data example2;
+130        input freq1 freq2@@;
+131        year = intnx('year', '01jan1970'd, _n_-1);
+132        format year year4.;
+133        cards;
+137        ;
+138        run;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.EXAMPLE2 has 19 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+139
+140        proc print data = example2;
+141        run;
+
+NOTE: There were 19 observations read from the data set WORK.EXAMPLE2.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+142
+143        proc sgplot data = example2;
+144        scatter x = year y = freq1;
+145        series x = year y = freq2;
+146        keylegend / location = inside position = topright;
+147        inset 'This is an example' 'try' / position = topleft;
+148        yaxis  label = 'freq';
+149        xaxis  label = 'year';
+150        run;
+NOTE: Listing image output written to ./ods_output/sgplot6.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+      
+
+151
+152
+153
+154        * customizing graph attributes
+155        * when creating graphs, we would like to make it attractive and easy to read.
+156        * there might be some times when you want stars instead of circles, or thicker lines, or a different color.
+157        * SGPLOT procedure includes options for controlling graph attributes;
+158        proc sgplot data = example2;
+159        * scatter plots with a filled circle 2mm in size;
+160        scatter x = year y = freq1 / markerattrs = (symbol = circlefilled size = 3MM);
+161        * series plots a line with 2mm thickness and 50% transparency;
+162        series x = year y = freq2 / lineattrs = (thickness = 2MM pattern = dash) transparency = 0.5 ;
+163        * axis lables and titles are b old;
+164        xaxis labelattrs = (weight = bold);
+165        yaxis label = 'freq' labelattrs = (weight = bold);
+166        title bold 'this is title (bold)';
+167        * legend, by default, is outside;
+168        keylegend / location = inside position = topleft;
+169        run;
+NOTE: Listing image output written to ./ods_output/sgplot7.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+      
+
+170
+171
+172        * panel graphs
+173        * differences between sgplot and sgpanel: (1). SGPLOT creates one-celled graphs (2). SGPANEL can generate multi-celled graphs;
+174        * SGPANEL creates a separate cell for each combination of values of the classification variables that you specify;
+175        * each of those cells uses the same variables on their X and Y axes;
+176        title;
+177        data wings;
+178        input type $ length wingspan @@;
+179        cards;
+184        ;
+185        run;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.WINGS has 11 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+186
+187        proc format;
+188        value $birdtype 'S' = 'songbirds' 'R' = 'raptors';
+189        run;
+NOTE: Format $BIRDTYPE has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+190
+191        proc sgpanel data = wings;
+192        panelby type / novarname spacing = 5;
+193        scatter x = wingspan y = length;
+194        format type $birdtype.;
+195        run;
+NOTE: Listing image output written to ./ods_output/sgpanel.svg.
+NOTE: PROCEDURE SGPANEL used (Total process time):
+      real time           0.09 seconds
+      cpu time            0.09 seconds
+      
+
+196
+197
+198        * saving graphics output
+199        * it is especially important when you want to create a presentation or to write a paper;

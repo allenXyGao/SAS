@@ -1,0 +1,149 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* macro */
+4
+5          * define macro variable and invoke macro variable;
+6          * e.g.1;
+7          %let country = 'USA';
+8          proc print data = sashelp.cars;
+9          where origin = &country;
+10         run;
+NOTE: SASHELP.CARS is a stand-in: its values are generated, not the documented 2004 model-year data.
+
+NOTE: There were 100 observations read from the data set SASHELP.CARS.
+      WHERE origin='USA';
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+11
+12         * e.g.2;
+13         %let country = USA;
+14         %let number = 6;
+15         proc print data = sashelp.cars;
+16         * referencing a macro variable by using double quotes;
+17         where origin = "&country" and cylinders = &number;
+18         run;
+
+NOTE: There were 84 observations read from the data set SASHELP.CARS.
+      WHERE (origin='USA') and (cylinders=6);
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+19
+20         * e.g.3;
+21         data example3;
+22         input a b;
+23         cards;
+27         ;
+28         run;
+
+NOTE: The data set WORK.EXAMPLE3 has 3 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+29         %macro printData(data);
+30         proc print data = &data;
+31         run;
+32         %mend printData;
+33
+34         %printData(example3);
+
+NOTE: There were 3 observations read from the data set WORK.EXAMPLE3.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+35
+36
+37         * Conditional and Iterative Statement;
+38         * iterative statement;
+39         * calculate the average weight for different cylinders = 4,6,8,10.;
+40         proc freq data = sashelp.cars;
+41         tables cylinders;
+42         run;
+NOTE: There were 100 observations read from the data set SASHELP.CARS.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+43
+44         * method 1: PROC SORT + PROC MEANS;
+45         proc sort data = sashelp.cars out = sorted;
+46         by cylinders;
+47         run;
+NOTE: There were 100 observations read from the data set SASHELP.CARS.
+NOTE: The data set WORK.SORTED has 100 observations and 15 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+      
+
+48         proc means data = sorted mean;
+49         var weight;
+50         by cylinders;
+51         run;
+NOTE: There were 100 observations read from the data set WORK.SORTED.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+52
+53         * method 2: MACRO, does not need to use PROC SORT;
+54         %macro CalAvg;
+55         %do i = 4 %to 10 %by 2;
+56         proc means data = sashelp.cars(where = (cylinders = &i)) mean;
+57         var weight;
+58         title "Average weight of cars with cylinders = &i";
+59         run;
+60         %end;
+61         %mend CalAvg;
+62
+63         %CalAvg;
+NOTE: There were 25 observations read from the data set SASHELP.CARS.
+      WHERE cylinders=4;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+NOTE: There were 100 observations read from the data set SASHELP.CARS.
+      WHERE cylinders=6;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+NOTE: There were 100 observations read from the data set SASHELP.CARS.
+      WHERE cylinders=8;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+NOTE: No observations were selected from data set SASHELP.CARS.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+64         title;
+65
+66
+67         /*self-invode*/
+68         %macro mysum(n);
+69         %if &n > 1 %then %eval(&n + %mysum(%eval(&n - 1)));
+70         %else &n;
+71         %mend mysum;
+72
+73         %put %mysum(4);
+10

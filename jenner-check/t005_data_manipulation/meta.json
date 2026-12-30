@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_data_manipulation",
+  "source_file": "Data Munipulation (DATA step & PROC SQL).sas",
+  "source_blob_sha": "c71beea27eacbd87430ba7d57b399792d7163004",
+  "source_commit": "206405c48f906aac1b01fbda8079fd880dd4e396",
+  "notes": "Script unmodified; inline data / sashelp only."
+}
